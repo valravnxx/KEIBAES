@@ -1,6 +1,84 @@
 {
  "noticias": [
   {
+   "id": "n4431",
+   "titular_en": "Two-time G1 winner Ascoli Piceno's half-sister Aqutiama set for promising debut at Kyoto 20 Nov 2026 21:28",
+   "fecha_texto": "2026-11-20 21:28",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4431",
+   "medio": "netkeiba",
+   "categoria": "cria",
+   "titular": "Aqutiama, hermana uterina de la doble ganadora de G1 Ascoli Piceno, lista para un debut prometedor en Kyoto",
+   "resumen": "Aqutiama, una potranca adquirida por 140 millones de yenes en las Select Sales de 2025, debutará este domingo en una carrera de nuevos en Kyoto. La hermana de Ascoli Piceno ha completado una preparación sólida en el Ritto Training Center bajo la supervisión de su cuadra.",
+   "texto": "Aqutiama es una de las yeguas a seguir en su debut de este domingo en la quinta carrera, una prueba para debutantes -conocida en Japón como 'Newcomer'- sobre 1.800 metros en hierba en el Kyoto Racecourse. Es hermana uterina de Ascoli Piceno, ganadora en dos ocasiones a nivel de G1. Aqutiama genera también grandes expectativas tras ser adquirida por 140 millones de yenes (impuestos no incluidos) como yearling -potrillo de un año- en las Select Sale de 2025.\n\nHa completado una preparación minuciosa, alternando la pista de pendiente ascendente y la pista plana en el Ritto Training Center. Durante las últimas tres semanas, no ha terminado por detrás de ningún compañero en los entrenamientos en pareja. A pesar del estado pesado de la pista de viruta de madera debido a la lluvia en el Ritto Training Center para su último entrenamiento, marcó 85,2 segundos en los seis furlongs, con parciales de 39,2 y 11,9, mostrando aún margen de reserva. Terminó a la par con un caballo de edad superior de la categoría de 3 victorias -nivel de tres triunfos dentro del sistema de clasificación por ganancias de la JRA-, tras haber dominado el entrenamiento de principio a fin.\n\nEl cuidador Nishitani asentía con aprobación. \"Tiene una sensaciones magníficas bajo la silla, como cabe esperar de una potranca con semejante origen. La fuerza y la compostura en sus movimientos una vez se pone en marcha demuestran que tiene calidad\", declaró. \"Será una carrera de 1.800 metros en hierba en una jornada de G1. El lote parece competitivo, pero lo afrontamos con ilusión\". Aqutiama buscará un estreno brillante frente a rivales de proyección.",
+   "caballos": [
+    "Ascoli Piceno",
+    "Aqutiama"
+   ]
+  },
+  {
+   "id": "n4429",
+   "titular_en": "Rodeo Drive in excellent condition as he targets second G1 victory in Mile Championship 20 Nov 2026 21:10",
+   "fecha_texto": "2026-11-20 21:10",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4429",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Rodeo Drive en excelente estado de forma de cara a su segunda victoria de G1 en el Mile Championship",
+   "resumen": "Rodeo Drive completó su último entrenamiento en el Miho Training Center bajo las órdenes de su jockey de cara al Mile Championship -carrera de máxima categoría Grado 1-. El potro se mostró en óptimas condiciones para buscar su segundo triunfo en la máxima categoría.",
+   "texto": "",
+   "caballos": [
+    "Rodeo Drive",
+    "Benvenuta"
+   ]
+  },
+  {
+   "id": "n4428",
+   "titular_en": "Expected odds for the G1 Mile Championship 20 Nov 2026 09:33",
+   "fecha_texto": "2026-11-20 09:33",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4428",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Cuotas previstas para el G1 Mile Championship",
+   "resumen": "Se han publicado las proyecciones de apuestas para la próxima edición del G1 Mile Championship -máxima categoría del galope-. La inteligencia artificial de la casa ha estimado las cotizaciones iniciales de los participantes.",
+   "texto": "",
+   "caballos": [
+    "Amber Fort",
+    "Aqutiama",
+    "Ascoli Piceno",
+    "Jantar Mantar",
+    "Laughterlines",
+    "Rodeo Drive"
+   ]
+  },
+  {
+   "id": "n4427",
+   "titular_en": "French challenger Erdenali arrives in Japan in bid to make G1 Mile Championship history 19 Nov 2026 17:27",
+   "fecha_texto": "2026-11-19 17:27",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4427",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "El aspirante francés Erdenali llega a Japón con el objetivo de hacer historia en el Mile Championship de G1",
+   "resumen": "El caballo francés Erdenali ha completado su entrenamiento final en el Kyoto Racecourse de cara al Mile Championship de G1. El preparador Francis-Henri Graffard se ha mostrado satisfecho con la adaptación del ejemplar a los tramos y a la pista japonesa.",
+   "texto": "",
+   "caballos": [
+    "Erdenali"
+   ]
+  },
+  {
+   "id": "n4426",
+   "titular_en": "Star Anise in top form as she aims to follow Laughterlines' lead in G1 Mile Championship 19 Nov 2026 17:19",
+   "fecha_texto": "2026-11-19 17:19",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4426",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Star Anise, en plena forma con el objetivo de emular a Laughterlines en el G1 Mile Championship",
+   "resumen": "Star Anise completa un entrenamiento en el Ritto Training Center de cara al G1 Mile Championship, donde se medirá a caballos de edad madura. Su preparador, Tomokazu Takano, destaca el excelente estado físico y mental de la potranca de tres años.",
+   "texto": "Star Anise en plena forma con el objetivo de emular a Laughterlines en el G1 Mile Championship\n\nOtra potranca de tres años intentará superar el reto de enfrentarse a los caballos de edad en el G1 de esta semana -el Mile Championship, una de las pruebas reina sobre la milla-.|\n\nAnise completó un entrenamiento en solitario en la pista en cuesta del Ritto Training Center el 18 de noviembre, cubriendo cuatro furlongs en 53,3 segundos, con tiempos parciales de 38,9 y 12,4 segundos. Ascendió por la pista con una acción enérgica y fluida.\n\n\"Tanto su condición física como mental son excelentes, por lo que la intención no era forzarla demasiado. Creo que pudo completar el entrenamiento con comodidad\", declaró con confianza el entrenador Tomokazu Takano. Se ha estado entrenando sin jinete a bordo durante esta preparación. \"Eso se debe sin duda a que está en un estado óptimo. Llevar un jinete a bordo la haría ir demasiado revolucionada. Todo lo que puedo decir es que se encuentra en un estado increíble\", afirmó el preparador, subrayando su excelente momento de forma.\n\nEl entrenador Takano señaló el estado de la pista como el motivo de su derrota anterior. \"Aunque el estado oficial del terreno se catalogó como blando, la superficie estaba peor que de costumbre. Su número de cajón y cómo se posicionó el lote hicieron que tuviera que correr por una zona aún peor de la pista\". No obstante, también extrajo aspectos positivos de su esfuerzo. \"En la cuarta curva parecía que iba a terminar muy retrasada, pero se las apañó para recortar distancias desde ahí. Su calidad es indiscutible\". Ahora buscará su tercera victoria de G1, tras la de Laughterlines.\n\n, con la esperanza de seguir los pasos de su coetánea Laughterlines, vencedora la semana pasada de la Queen Elizabeth II Cup (el G1 para yeguas de 2.200 metros).",
+   "caballos": [
+    "Star Anise",
+    "Laughterlines"
+   ]
+  },
+  {
    "id": "n4425",
    "titular_en": "Sixpence in excellent condition as he targets Spring-Autumn mile G1 double in Mile Championship 19 Nov 2026 17:12",
    "fecha_texto": "2026-11-19 17:12",
