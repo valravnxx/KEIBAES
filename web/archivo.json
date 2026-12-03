@@ -1,6 +1,64 @@
 {
  "noticias": [
   {
+   "id": "n4447",
+   "titular_en": "Ethical Diamond targets G1 Japan Cup glory after making history at Del Mar 25 Nov 2026 21:55",
+   "fecha_texto": "2026-11-25 21:55",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4447",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "Ethical Diamond apunta a la gloria en el G1 Japan Cup tras hacer historia en Del Mar",
+   "resumen": "Ethical Diamond busca la victoria en el G1 Japan Cup -la prueba internacional más prestigiosa del calendario japonés- tras su paso por los obstáculos y su triunfo en Estados Unidos. El caballo se encuentra en buenas condiciones en Japón bajo el cuidado de su equipo y con el jockey Ryusei Sakai a los lomos.",
+   "texto": "",
+   "caballos": [
+    "Ethical Diamond"
+   ]
+  },
+  {
+   "id": "n4446",
+   "titular_en": "\"It's going to be a spectacular race,\" Ryusei Sakai excited to partner Ethical Diamond in G1 Japan Cup 25 Nov 2026 21:49",
+   "fecha_texto": "2026-11-25 21:49",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4446",
+   "medio": "netkeiba",
+   "categoria": "jockeys",
+   "titular": "«Va a ser una carrera espectacular», Ryusei Sakai muestra su ilusión por montar a Ethical Diamond en el G1 Japan Cup",
+   "resumen": "El jockey Ryusei Sakai pilotará por primera vez al irlandés Ethical Diamond en el G1 Japan Cup, prueba que ofrece multimillonarios premios. El jinete japonés manifestó su entusiasmo en Tokio ante este importante compromiso internacional en casa.",
+   "texto": "«Va a ser una carrera espectacular», Ryusei Sakai muestra su ilusión por montar a Ethical Diamond en el G1 Japan Cup.\n\nDiamond (al Azote, 6 años) tiene una trayectoria inusual que incluye su participación en carreras de obstáculos. El año pasado se impuso en el G1 Breeders' Cup Turf y una nueva victoria le reportaría el premio de 500 millones de yenes al vencedor, además de un bonus de 5 millones de dólares. Intentará batir a un lote fuerte para adjudicarse una bonificación total cercana a los 1.300 millones de yenes. Ryusei Sakai, que formará pareja con el caballo por primera vez, acudió a un acto celebrado en Tokio el día 24 y transmitió su motivación con la frase: «Va a ser una carrera espectacular».\n\nAllí compareció luciendo un reloj Longines Master Collection Chrono Moonphase y expuso sus perspectivas ante la carrera.\n\nDiamond hace unas dos semanas. «Es una gran oportunidad para mí. Es un honor montar a un caballo procedente de Irlanda en el G1 Japan Cup -la prueba internacional más prestigiosa del calendario de la JRA (Japan Racing Association)-, y quiero estar a la altura de las expectativas», señaló con entusiasmo. Sakai persigue desde hace tiempo la meta de consolidarse como un jockey capaz de competir de forma regular en el extranjero, por lo que pilotar a un aspirante internacional en una prueba de máximo nivel G1 en su propio país adquiere un significado especial. Asimismo, presenció en directo el triunfo de Diamond en el Breeders' Cup Turf de la campaña anterior. «El año pasado logró una victoria imponente frente a rivales de entidad. Pienso que no desentonará ante los participantes de este año», afirmó Sakai, exhibiendo seguridad a pesar de su estreno conjunto.\n\nconsiderada de forma general como un duelo para determinar el mejor caballo de carreras del mundo, Sakai afronta el reto con ilusión. \"Pienso que va a ser una carrera espectacular\", afirmó, manifestando su entusiasmo por formar parte de la prueba a lomos de uno de los principales favoritos.",
+   "caballos": [
+    "Ethical Diamond"
+   ]
+  },
+  {
+   "id": "n4445",
+   "titular_en": "Expected odds for the G1 Japan Cup 25 Nov 2026 10:04",
+   "fecha_texto": "2026-11-25 10:04",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4445",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "Cuotas previstas para el G1 Japan Cup",
+   "resumen": "La inteligencia artificial de la publicación proyecta las cuotas iniciales para la próxima edición del G1 Japan Cup. Calandagan encabeza las apuestas como favorito para defender el título logrado el año pasado.",
+   "texto": "Y nuestra inteligencia artificial interna ha proyectado las cuotas de apuestas previstas para cada participante.\n\nCalandagan, el ganador del año pasado, partirá presumiblemente como favorito de la carrera con una cuota de 2,4.\n\n, que logró su tercera victoria de G1 en el Tenno Sho (Autumn) -una de las pruebas más prestigiosas del calendario clásico de otoño-, saldrá previsiblemente como segundo favorito, mientras que Ombudsman, el Caballo del Año en Europa de esta temporada, se proyecta como el tercer favorito.",
+   "caballos": [
+    "Calandagan",
+    "Ombudsman"
+   ]
+  },
+  {
+   "id": "n4444",
+   "titular_en": "The Door Calandagan Opened: Why the World's Best Are Targeting the Japan Cup 24 Nov 2026 19:19",
+   "fecha_texto": "2026-11-24 19:19",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4444",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "La puerta que abrió Calandagan: por qué los mejores del mundo apuntan a la Japan Cup",
+   "resumen": "La Japan Cup atrae a una destacada participación internacional encabezada por Calandagan y Ombudsman, consolidando su proyección global tras el éxito del año pasado. Las victorias previas de caballos extranjeros y la experiencia acumulada en los protocolos de cuarentena reducen la incertidumbre para las cuadras foráneas.",
+   "texto": "",
+   "caballos": [
+    "Calandagan",
+    "Ombudsman"
+   ]
+  },
+  {
    "id": "n4443",
    "titular_en": "European Horse of the Year Ombudsman heads powerful overseas challenge for Japan Cup 24 Nov 2026 19:07",
    "fecha_texto": "2026-11-24 19:07",
