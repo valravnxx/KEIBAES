@@ -1,6 +1,36 @@
 {
  "noticias": [
   {
+   "id": "n4466",
+   "titular_en": "Ombudsman crowned G1 Japan Cup champion with commanding victory in career finale 1 hrs",
+   "fecha_texto": "2026-11-29 13:11",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4466",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "Ombudsman se corona campeón del G1 Japan Cup con una contundente victoria en su despedida de las pistas",
+   "resumen": "El favorito Ombudsman se impuso en el Tokyo Racecourse en la 46ª edición del G1 Japan Cup, el prestigioso 2400 metros internacional de otoño. El ejemplar entrenado por John y Thady Gosden cerró así su campaña hípica antes de la retirada.",
+   "texto": "Ombudsman, el favorito montado por William Buick, se situó en el grupo intermedio antes de abrirse paso por el pelotón en la recta final para tomar el liderato y ganar la 46ª edición del G1 Japan Cup -la prueba internacional de referencia sobre 2400 metros que cierra el otoño clásico- en el Tokyo Racecourse el día 29. Derrotó por un cuerpo y medio al tercer favorito, Calandagan, que protagonizó un fuerte remate final por el exterior. El tiempo ganador fue de 2:22.7.\n\nEl Caballo del Año en Europa, que este año se impuso en el Dubai Turf, el Prince of Wales's Stakes y el Champion Stakes, puso fin a su carrera deportiva por todo lo alto con una victoria decisiva en el G1 Japan Cup -la cumbre internacional del calendario otoñal japonés-.\n\nEsta victoria supuso el triunfo de un ejemplar entrenado en el extranjero -procedente de los circuitos hípicos de fuera de Japón-, y el segundo año consecutivo en el que un foráneo gana la carrera, tras el triunfo de Calandagan el año pasado. Tanto Buick como los entrenadores John y Thady Gosden consiguieron su primer G1 Japan Cup -la gran cita internacional de la Japan Racing Association-.",
+   "caballos": [
+    "Ombudsman",
+    "Calandagan"
+   ]
+  },
+  {
+   "id": "n4465",
+   "titular_en": "Rapier holds off Yabusame to claim first graded stakes victory in G3 Keihan Hai 1 hrs",
+   "fecha_texto": "2026-11-29 13:11",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4465",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Rapier resiste a Yabusame para lograr su primera victoria en stakes graduados en el G3 Keihan Hai",
+   "resumen": "Rapier se impuso por un cabeza en el G3 Keihan Hai en el hipódromo de Kyoto bajo la monta de Daisuke Sasaki. Esta supone la primera victoria en una carrera de grupo para el ejemplar tras varios puestos de honor.",
+   "texto": "Rapier, el segundo favorito montado por Daisuke Sasaki, siguió el ritmo en el grupo intermedio antes de tomar la cabeza y contener una embestida final en un final apretado para ganar la 71.ª edición del G3 Keihan Hai -una prueba de grupo que forma parte del circuito de la JRA (Japan Racing Association)- en el Kyoto Racecourse el día 29. Superó por un cabeza al cuarto favorito, Yabusame, que venía desde posiciones muy atrasadas. El tiempo ganador fue de 1:08.2.\n\nPreviamente había terminado segundo en tres ocasiones y tercero en dos dentro de las carreras de stakes graduados -pruebas de la máxima categoría del circuito principal-. Tras finalizar 13.º en el G1 Sprinters Stakes -la máxima categoría de la velocidad japonesa- en su última salida, al salir lento de los givales, se recuperó con estilo para asegurar su ansiada primera victoria en una carrera de grupo.",
+   "caballos": [
+    "Rapier",
+    "Yabusame"
+   ]
+  },
+  {
    "id": "n4464",
    "titular_en": "\"I'm glad we got the win,\" Ryusei Sakai celebrates Golden Promise's first graded stakes victory 28 Nov 2026 19:55",
    "fecha_texto": "2026-11-28 19:55",
