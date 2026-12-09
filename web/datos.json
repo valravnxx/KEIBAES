@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-08T16:44:24+00:00",
+ "actualizado": "2026-12-09T18:58:19+00:00",
  "noticias": [
   {
    "id": "n4413",
@@ -571,6 +571,21 @@
    ]
   },
   {
+   "id": "n4488",
+   "titular_en": "Mikki Fight claims first JRA G1 victory under Keita Tosaki in thrilling G1 Champions Cup finish 06 Dec 2026 20:37",
+   "fecha_texto": "2026-12-06 20:37",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4488",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Mikki Fight logra su primera victoria en un G1 de la JRA bajo la monta de Keita Tosaki en un emocionante final del G1 Champions Cup",
+   "resumen": "Mikki Fight se impuso en el G1 Champions Cup tras una intensa llegada de tres caballos en la recta final. El favorito de cinco años logró así su primer triunfo en la máxima categoría de la Japan Racing Association.",
+   "texto": "",
+   "caballos": [
+    "Mikki Fight",
+    "mancer"
+   ]
+  },
+  {
    "id": "n4460",
    "titular_en": "1 Les Yeux Noirs, daughter of Kitasan Black and Almond Eye, set for debut 669 views",
    "fecha_texto": "2026-12-06 14:22",
@@ -902,24 +917,9 @@
     "Ramjet",
     "Meursault"
    ]
-  },
-  {
-   "id": "n4467",
-   "titular_en": "\"I'm glad he could sign off with a victory,\" Ombudsman shows his class in G1 Japan Cup triumph 57 min",
-   "fecha_texto": "2026-11-29 13:14",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4467",
-   "medio": "netkeiba",
-   "categoria": "internacional",
-   "titular": "«Me alegra que haya podido despedirse con una victoria», Ombudsman muestra su clase en el triunfo del G1 Japan Cup",
-   "resumen": "El favorito Ombudsman se impuso con claridad en el G1 Japan Cup -la prueba internacional de referencia en el calendario otoñal japonés-, culminando su carrera con un premio millonario. El vencedor del año pasado, Calandagan, ocupó la segunda posición en esta última actuación del campeón europeo.",
-   "texto": "«Me alegra que haya podido despedirse con una victoria», Ombudsman muestra su clase en la victoria del G1 Japan Cup\n\nOmbudsman, partido como favorito, desplegó una aceleración decisiva en la recta de meta para vencer en el G1 Japan Cup -la carrera internacional de referencia del otoño sobre 2.400 metros- de manera imponente, demostrando los motivos por los que fue coronado como el Caballo del Año en Europa esta temporada. Además de los 500 millones de yenes destinados al ganador, se embolsó un bonus de 5 millones de dólares (aproximadamente 800 millones de yenes). El vencedor del año pasado y segundo favorito, Calandagan, concluyó en segunda posición, mientras que el tercer favorito cruzó la meta a continuación.\n\nTras la prueba, William Buick declaró con una sonrisa: «El viaje transcurrió muy bien y su estado tras llegar a Japón era excelente. Salió rápido y aseguró una buena posición. Una vez que se abrió hueco en la recta, su aceleración fue exactamente la que cabe esperar de un campeón. Esta era su última carrera, así que estoy encantado de que haya podido concluir su trayectoria con una victoria. Es un caballo muy especial en mi carrera».",
-   "caballos": [
-    "Ombudsman",
-    "Calandagan"
-   ]
   }
  ],
- "hay_archivo": 308,
+ "hay_archivo": 309,
  "carreras": [
   {
    "id": "a05b821064",
@@ -929,7 +929,7 @@
    "fecha": "2026-01-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0104nakayamakimpai.html",
    "anio": 2026,
-   "dias": -338,
+   "dias": -339,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -954,7 +954,7 @@
    "fecha": "2026-01-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0104kyotokimpai.html",
    "anio": 2026,
-   "dias": -338,
+   "dias": -339,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -979,7 +979,7 @@
    "fecha": "2026-01-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0111fairy.html",
    "anio": 2026,
-   "dias": -331,
+   "dias": -332,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1004,7 +1004,7 @@
    "fecha": "2026-01-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0112shinzan-kinen.html",
    "anio": 2026,
-   "dias": -330,
+   "dias": -331,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1029,7 +1029,7 @@
    "fecha": "2026-01-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0118keisei.html",
    "anio": 2026,
-   "dias": -324,
+   "dias": -325,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1054,7 +1054,7 @@
    "fecha": "2026-01-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0118nikkei-shinshun.html",
    "anio": 2026,
-   "dias": -324,
+   "dias": -325,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -1079,7 +1079,7 @@
    "fecha": "2026-01-24",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0124kokura-himba.html",
    "anio": 2026,
-   "dias": -318,
+   "dias": -319,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1104,7 +1104,7 @@
    "fecha": "2026-01-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0125ajcc.html",
    "anio": 2026,
-   "dias": -317,
+   "dias": -318,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -1129,7 +1129,7 @@
    "fecha": "2026-01-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0125procyon.html",
    "anio": 2026,
-   "dias": -317,
+   "dias": -318,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -1154,7 +1154,7 @@
    "fecha": "2026-02-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0201negishi.html",
    "anio": 2026,
-   "dias": -310,
+   "dias": -311,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "arena",
@@ -1179,7 +1179,7 @@
    "fecha": "2026-02-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0201silkroad.html",
    "anio": 2026,
-   "dias": -310,
+   "dias": -311,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1204,7 +1204,7 @@
    "fecha": "2026-02-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0208kisaragi.html",
    "anio": 2026,
-   "dias": -303,
+   "dias": -304,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1229,7 +1229,7 @@
    "fecha": "2026-02-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0208tokyo-shimbun.html",
    "anio": 2026,
-   "dias": -303,
+   "dias": -304,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1254,7 +1254,7 @@
    "fecha": "2026-02-14",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0214queen.html",
    "anio": 2026,
-   "dias": -297,
+   "dias": -298,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1279,7 +1279,7 @@
    "fecha": "2026-02-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0215kyodonews.html",
    "anio": 2026,
-   "dias": -296,
+   "dias": -297,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1304,7 +1304,7 @@
    "fecha": "2026-02-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0215kyoto-kinen.html",
    "anio": 2026,
-   "dias": -296,
+   "dias": -297,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -1329,7 +1329,7 @@
    "fecha": "2026-02-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0221diamond.html",
    "anio": 2026,
-   "dias": -290,
+   "dias": -291,
    "estado": "pasada",
    "distancia": 3400,
    "superficie": "cesped",
@@ -1354,7 +1354,7 @@
    "fecha": "2026-02-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0221hankyu.html",
    "anio": 2026,
-   "dias": -290,
+   "dias": -291,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1379,7 +1379,7 @@
    "fecha": "2026-02-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0222february.html",
    "anio": 2026,
-   "dias": -289,
+   "dias": -290,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "arena",
@@ -1404,7 +1404,7 @@
    "fecha": "2026-02-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0222kokura-daishoten.html",
    "anio": 2026,
-   "dias": -289,
+   "dias": -290,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1429,7 +1429,7 @@
    "fecha": "2026-02-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0228ocean.html",
    "anio": 2026,
-   "dias": -283,
+   "dias": -284,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1454,7 +1454,7 @@
    "fecha": "2026-03-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0301nakayama-kinen.html",
    "anio": 2026,
-   "dias": -282,
+   "dias": -283,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1479,7 +1479,7 @@
    "fecha": "2026-03-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0301tulip.html",
    "anio": 2026,
-   "dias": -282,
+   "dias": -283,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1504,7 +1504,7 @@
    "fecha": "2026-03-07",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0307nakayama-himba.html",
    "anio": 2026,
-   "dias": -276,
+   "dias": -277,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1529,7 +1529,7 @@
    "fecha": "2026-03-07",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0307fillies.html",
    "anio": 2026,
-   "dias": -276,
+   "dias": -277,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1554,7 +1554,7 @@
    "fecha": "2026-03-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0308yayoi.html",
    "anio": 2026,
-   "dias": -275,
+   "dias": -276,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1579,7 +1579,7 @@
    "fecha": "2026-03-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0315spring.html",
    "anio": 2026,
-   "dias": -268,
+   "dias": -269,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1604,7 +1604,7 @@
    "fecha": "2026-03-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0315kinko.html",
    "anio": 2026,
-   "dias": -268,
+   "dias": -269,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1619,7 +1619,9 @@
       "Queen's Walk"
      ]
     ]
-   }
+   },
+   "race_id": "202607010211",
+   "hora_jst": "15:15"
   },
   {
    "id": "4c7ffc794b",
@@ -1629,7 +1631,7 @@
    "fecha": "2026-03-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0321flower.html",
    "anio": 2026,
-   "dias": -262,
+   "dias": -263,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1644,7 +1646,9 @@
       "Lesedrama"
      ]
     ]
-   }
+   },
+   "race_id": "202606020711",
+   "hora_jst": "15:45"
   },
   {
    "id": "1c67cb6bf3",
@@ -1654,7 +1658,7 @@
    "fecha": "2026-03-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0321falcon.html",
    "anio": 2026,
-   "dias": -262,
+   "dias": -263,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1669,7 +1673,9 @@
       "Yankee Barows"
      ]
     ]
-   }
+   },
+   "race_id": "202607010311",
+   "hora_jst": "15:20"
   },
   {
    "id": "1f8101b5cf",
@@ -1679,7 +1685,7 @@
    "fecha": "2026-03-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0322hanshin-daishoten.html",
    "anio": 2026,
-   "dias": -261,
+   "dias": -262,
    "estado": "pasada",
    "distancia": 3000,
    "superficie": "cesped",
@@ -1706,7 +1712,7 @@
    "fecha": "2026-03-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0322aichi.html",
    "anio": 2026,
-   "dias": -261,
+   "dias": -262,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1733,7 +1739,7 @@
    "fecha": "2026-03-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0328nikkei.html",
    "anio": 2026,
-   "dias": -255,
+   "dias": -256,
    "estado": "pasada",
    "distancia": 2500,
    "superficie": "cesped",
@@ -1760,7 +1766,7 @@
    "fecha": "2026-03-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0328mainichi.html",
    "anio": 2026,
-   "dias": -255,
+   "dias": -256,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1787,7 +1793,7 @@
    "fecha": "2026-03-29",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0329march.html",
    "anio": 2026,
-   "dias": -254,
+   "dias": -255,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -1814,7 +1820,7 @@
    "fecha": "2026-03-29",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0329takamatsunomiya.html",
    "anio": 2026,
-   "dias": -254,
+   "dias": -255,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1841,7 +1847,7 @@
    "fecha": "2026-04-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0404lord-derby.html",
    "anio": 2026,
-   "dias": -248,
+   "dias": -249,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1868,7 +1874,7 @@
    "fecha": "2026-04-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0404churchill.html",
    "anio": 2026,
-   "dias": -248,
+   "dias": -249,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1893,7 +1899,7 @@
    "fecha": "2026-04-05",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0405osaka.html",
    "anio": 2026,
-   "dias": -247,
+   "dias": -248,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1920,7 +1926,7 @@
    "fecha": "2026-04-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0411newzealand.html",
    "anio": 2026,
-   "dias": -241,
+   "dias": -242,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1945,7 +1951,7 @@
    "fecha": "2026-04-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0411hanshin-himba.html",
    "anio": 2026,
-   "dias": -241,
+   "dias": -242,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1972,7 +1978,7 @@
    "fecha": "2026-04-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0412oka.html",
    "anio": 2026,
-   "dias": -240,
+   "dias": -241,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1999,7 +2005,7 @@
    "fecha": "2026-04-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0418antares.html",
    "anio": 2026,
-   "dias": -234,
+   "dias": -235,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -2026,7 +2032,7 @@
    "fecha": "2026-04-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0419satsuki.html",
    "anio": 2026,
-   "dias": -233,
+   "dias": -234,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2053,7 +2059,7 @@
    "fecha": "2026-04-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0419fukushima-himba.html",
    "anio": 2026,
-   "dias": -233,
+   "dias": -234,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -2080,7 +2086,7 @@
    "fecha": "2026-04-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0425aoba.html",
    "anio": 2026,
-   "dias": -227,
+   "dias": -228,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2105,7 +2111,7 @@
    "fecha": "2026-04-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0426flora.html",
    "anio": 2026,
-   "dias": -226,
+   "dias": -227,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2130,7 +2136,7 @@
    "fecha": "2026-04-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0426yomiuri-milers.html",
    "anio": 2026,
-   "dias": -226,
+   "dias": -227,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2157,7 +2163,7 @@
    "fecha": "2026-05-02",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0502keio-hai.html",
    "anio": 2026,
-   "dias": -220,
+   "dias": -221,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -2184,7 +2190,7 @@
    "fecha": "2026-05-02",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0502unicorn.html",
    "anio": 2026,
-   "dias": -220,
+   "dias": -221,
    "estado": "pasada",
    "distancia": 1900,
    "superficie": "arena",
@@ -2211,7 +2217,7 @@
    "fecha": "2026-05-03",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0503tenno-spring.html",
    "anio": 2026,
-   "dias": -219,
+   "dias": -220,
    "estado": "pasada",
    "distancia": 3200,
    "superficie": "cesped",
@@ -2238,7 +2244,7 @@
    "fecha": "2026-05-09",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0509epsom.html",
    "anio": 2026,
-   "dias": -213,
+   "dias": -214,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -2265,7 +2271,7 @@
    "fecha": "2026-05-09",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0509kyoto-shimbun.html",
    "anio": 2026,
-   "dias": -213,
+   "dias": -214,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -2292,7 +2298,7 @@
    "fecha": "2026-05-10",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0510nhk-mile.html",
    "anio": 2026,
-   "dias": -212,
+   "dias": -213,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2319,7 +2325,7 @@
    "fecha": "2026-05-16",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0516niigata-daishoten.html",
    "anio": 2026,
-   "dias": -206,
+   "dias": -207,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2346,7 +2352,7 @@
    "fecha": "2026-05-17",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0517victoria.html",
    "anio": 2026,
-   "dias": -205,
+   "dias": -206,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2373,7 +2379,7 @@
    "fecha": "2026-05-23",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0523heian.html",
    "anio": 2026,
-   "dias": -199,
+   "dias": -200,
    "estado": "pasada",
    "distancia": 1900,
    "superficie": "arena",
@@ -2434,7 +2440,7 @@
     }
    ],
    "fuente": "https://japanracing.jp/_news2026/260524.html",
-   "dias": -198
+   "dias": -199
   },
   {
    "id": "4349342559",
@@ -2444,7 +2450,7 @@
    "fecha": "2026-05-24",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0524oaks.html",
    "anio": 2026,
-   "dias": -198,
+   "dias": -199,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2471,7 +2477,7 @@
    "fecha": "2026-05-30",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0530aoi.html",
    "anio": 2026,
-   "dias": -192,
+   "dias": -193,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -2498,7 +2504,7 @@
    "fecha": "2026-05-31",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0531derby.html",
    "anio": 2026,
-   "dias": -191,
+   "dias": -192,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2525,7 +2531,7 @@
    "fecha": "2026-05-31",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0531meguro.html",
    "anio": 2026,
-   "dias": -191,
+   "dias": -192,
    "estado": "pasada",
    "distancia": 2500,
    "superficie": "cesped",
@@ -2566,7 +2572,7 @@
      ]
     ]
    },
-   "dias": -184,
+   "dias": -185,
    "estado": "pasada",
    "race_id": "202605030211",
    "hora_jst": "15:40"
@@ -2593,7 +2599,7 @@
      ]
     ]
    },
-   "dias": -178,
+   "dias": -179,
    "estado": "pasada",
    "race_id": "202602010111",
    "hora_jst": "15:45"
@@ -2655,7 +2661,7 @@
     }
    ],
    "fuente": "https://japanracing.jp/_news2026/pdf/260614.pdf",
-   "dias": -177
+   "dias": -178
   },
   {
    "id": "ca3501615c",
@@ -2679,7 +2685,7 @@
      ]
     ]
    },
-   "dias": -177,
+   "dias": -178,
    "estado": "pasada",
    "race_id": "202609030411",
    "hora_jst": "15:40"
@@ -2706,7 +2712,7 @@
      ]
     ]
    },
-   "dias": -170,
+   "dias": -171,
    "estado": "pasada",
    "race_id": "202605030611",
    "hora_jst": "15:45"
@@ -2733,7 +2739,7 @@
      ]
     ]
    },
-   "dias": -170,
+   "dias": -171,
    "estado": "pasada",
    "race_id": "202609030611",
    "hora_jst": "15:30"
@@ -2760,7 +2766,7 @@
      ]
     ]
    },
-   "dias": -163,
+   "dias": -164,
    "estado": "pasada",
    "race_id": "202603020211",
    "hora_jst": "15:45"
@@ -2787,7 +2793,7 @@
      ]
     ]
    },
-   "dias": -163,
+   "dias": -164,
    "estado": "pasada",
    "race_id": "202602010611",
    "hora_jst": "15:20"
@@ -2814,7 +2820,7 @@
      ]
     ]
    },
-   "dias": -156,
+   "dias": -157,
    "estado": "pasada",
    "race_id": "202610020411",
    "hora_jst": "15:45"
@@ -2841,7 +2847,7 @@
      ]
     ]
    },
-   "dias": -149,
+   "dias": -150,
    "estado": "pasada",
    "race_id": "202603020611",
    "hora_jst": "15:45"
@@ -2868,7 +2874,7 @@
      ]
     ]
    },
-   "dias": -142,
+   "dias": -143,
    "estado": "pasada",
    "race_id": "202610020811",
    "hora_jst": "15:45"
@@ -2895,7 +2901,7 @@
      ]
     ]
    },
-   "dias": -142,
+   "dias": -143,
    "estado": "pasada",
    "race_id": "202602011211",
    "hora_jst": "15:20"
@@ -2922,7 +2928,7 @@
      ]
     ]
    },
-   "dias": -135,
+   "dias": -136,
    "estado": "pasada",
    "race_id": "202604020207",
    "hora_jst": "15:45"
@@ -2949,7 +2955,7 @@
      ]
     ]
    },
-   "dias": -135,
+   "dias": -136,
    "estado": "pasada",
    "race_id": "202607020207",
    "hora_jst": "15:35"
@@ -2975,7 +2981,7 @@
      ]
     ]
    },
-   "dias": -128,
+   "dias": -129,
    "estado": "pasada",
    "race_id": "202604020407",
    "hora_jst": "15:45"
@@ -3002,7 +3008,7 @@
      ]
     ]
    },
-   "dias": -128,
+   "dias": -129,
    "estado": "pasada",
    "race_id": "202601010411",
    "hora_jst": "15:25"
@@ -3029,7 +3035,7 @@
      ]
     ]
    },
-   "dias": -122,
+   "dias": -123,
    "estado": "pasada",
    "race_id": "202601010511",
    "hora_jst": "15:25"
@@ -3056,7 +3062,7 @@
      ]
     ]
    },
-   "dias": -121,
+   "dias": -122,
    "estado": "pasada",
    "race_id": "202604020607",
    "hora_jst": "15:35"
@@ -3083,7 +3089,7 @@
      ]
     ]
    },
-   "dias": -121,
+   "dias": -122,
    "estado": "pasada",
    "race_id": "202607020607",
    "hora_jst": "15:45"
@@ -3110,7 +3116,7 @@
      ]
     ]
    },
-   "dias": -114,
+   "dias": -115,
    "estado": "pasada",
    "race_id": "202607020807",
    "hora_jst": "15:35"
@@ -3137,7 +3143,7 @@
      ]
     ]
    },
-   "dias": -114,
+   "dias": -115,
    "estado": "pasada",
    "race_id": "202601010811",
    "hora_jst": "15:45"
@@ -3164,7 +3170,7 @@
      ]
     ]
    },
-   "dias": -107,
+   "dias": -108,
    "estado": "pasada",
    "race_id": "202604030207",
    "hora_jst": "15:25"
@@ -3191,7 +3197,7 @@
      ]
     ]
    },
-   "dias": -107,
+   "dias": -108,
    "estado": "pasada",
    "race_id": "202601020211",
    "hora_jst": "15:45"
@@ -3218,7 +3224,7 @@
      ]
     ]
    },
-   "dias": -100,
+   "dias": -101,
    "estado": "pasada",
    "race_id": "202604030408",
    "hora_jst": "15:45"
@@ -3245,7 +3251,7 @@
      ]
     ]
    },
-   "dias": -100,
+   "dias": -101,
    "estado": "pasada",
    "race_id": "202607030407",
    "hora_jst": "15:35"
@@ -3272,7 +3278,7 @@
      ]
     ]
    },
-   "dias": -94,
+   "dias": -95,
    "estado": "pasada",
    "race_id": "202606040111",
    "hora_jst": "15:45",
@@ -3445,7 +3451,7 @@
      ]
     ]
    },
-   "dias": -94,
+   "dias": -95,
    "estado": "pasada",
    "race_id": "202601020511",
    "hora_jst": "15:20",
@@ -3555,7 +3561,7 @@
      ]
     ]
    },
-   "dias": -93,
+   "dias": -94,
    "estado": "pasada"
   },
   {
@@ -3580,7 +3586,7 @@
      ]
     ]
    },
-   "dias": -93,
+   "dias": -94,
    "estado": "pasada",
    "race_id": "202609040211",
    "hora_jst": "15:30",
@@ -3753,7 +3759,7 @@
      ]
     ]
    },
-   "dias": -87,
+   "dias": -88,
    "estado": "pasada",
    "race_id": "202609040311",
    "hora_jst": "15:45",
@@ -3926,7 +3932,7 @@
      ]
     ]
    },
-   "dias": -86,
+   "dias": -87,
    "estado": "pasada"
   },
   {
@@ -3951,7 +3957,7 @@
      ]
     ]
    },
-   "dias": -86,
+   "dias": -87,
    "estado": "pasada"
   },
   {
@@ -3976,7 +3982,7 @@
      ]
     ]
    },
-   "dias": -79,
+   "dias": -80,
    "estado": "pasada",
    "race_id": "202606040611",
    "hora_jst": "15:45",
@@ -4122,7 +4128,7 @@
      ]
     ]
    },
-   "dias": -78,
+   "dias": -79,
    "estado": "pasada"
   },
   {
@@ -4147,7 +4153,7 @@
      ]
     ]
    },
-   "dias": -73,
+   "dias": -74,
    "estado": "pasada",
    "race_id": "202609040811",
    "hora_jst": "15:45",
@@ -4353,7 +4359,7 @@
    "participantes": [],
    "llegada": [],
    "fuente": "https://en.netkeiba.com/library/detail.html?no=233",
-   "dias": -72
+   "dias": -73
   },
   {
    "id": "2c37c4d487",
@@ -4377,7 +4383,7 @@
      ]
     ]
    },
-   "dias": -72,
+   "dias": -73,
    "estado": "pasada",
    "race_id": "202606040911",
    "hora_jst": "15:40",
@@ -4550,7 +4556,7 @@
      ]
     ]
    },
-   "dias": -65,
+   "dias": -66,
    "estado": "pasada",
    "race_id": "202605040211",
    "hora_jst": "15:45",
@@ -4732,7 +4738,7 @@
      ]
     ]
    },
-   "dias": -65,
+   "dias": -66,
    "estado": "pasada",
    "race_id": "202608040211",
    "hora_jst": "15:30",
@@ -4923,7 +4929,7 @@
      ]
     ]
    },
-   "dias": -59,
+   "dias": -60,
    "estado": "pasada",
    "race_id": "202605040311",
    "hora_jst": "15:45",
@@ -5051,7 +5057,7 @@
      ]
     ]
    },
-   "dias": -58,
+   "dias": -59,
    "estado": "pasada",
    "race_id": "202605040411",
    "hora_jst": "15:45",
@@ -5224,7 +5230,7 @@
      ]
     ]
    },
-   "dias": -57,
+   "dias": -58,
    "estado": "pasada",
    "race_id": "202608040511",
    "hora_jst": "15:45",
@@ -5415,7 +5421,7 @@
      ]
     ]
    },
-   "dias": -52,
+   "dias": -53,
    "estado": "pasada",
    "race_id": "202605040611",
    "hora_jst": "15:45",
@@ -5563,7 +5569,7 @@
    "ficha": {
     "que_es": "Tercera y última pata de la triple corona femenina japonesa."
    },
-   "dias": -51
+   "dias": -52
   },
   {
    "id": "0133728f9c",
@@ -5587,7 +5593,7 @@
      ]
     ]
    },
-   "dias": -51,
+   "dias": -52,
    "estado": "pasada",
    "race_id": "202608040711",
    "hora_jst": "15:40",
@@ -5769,7 +5775,7 @@
      ]
     ]
    },
-   "dias": -45,
+   "dias": -46,
    "estado": "pasada",
    "race_id": "202605040811",
    "hora_jst": "15:45",
@@ -5915,7 +5921,7 @@
      ]
     ]
    },
-   "dias": -44,
+   "dias": -45,
    "estado": "pasada",
    "race_id": "202608040911",
    "participantes": [
@@ -6105,7 +6111,7 @@
      ]
     ]
    },
-   "dias": -38,
+   "dias": -39,
    "estado": "pasada",
    "race_id": "202608041011",
    "hora_jst": "15:45",
@@ -6233,7 +6239,7 @@
      ]
     ]
    },
-   "dias": -37,
+   "dias": -38,
    "estado": "pasada",
    "race_id": "202605041111",
    "hora_jst": "15:40",
@@ -6415,7 +6421,7 @@
      ]
     ]
    },
-   "dias": -31,
+   "dias": -32,
    "estado": "pasada",
    "race_id": "202605050111",
    "hora_jst": "15:35",
@@ -6534,7 +6540,7 @@
      ]
     ]
    },
-   "dias": -30,
+   "dias": -31,
    "estado": "pasada",
    "race_id": "202605050211",
    "hora_jst": "15:30",
@@ -6725,7 +6731,7 @@
      ]
     ]
    },
-   "dias": -30,
+   "dias": -31,
    "estado": "pasada",
    "race_id": "202608050211",
    "hora_jst": "15:45",
@@ -6898,7 +6904,7 @@
      ]
     ]
    },
-   "dias": -24,
+   "dias": -25,
    "estado": "pasada",
    "race_id": "202605050311",
    "hora_jst": "15:30",
@@ -7071,7 +7077,7 @@
      ]
     ]
    },
-   "dias": -24,
+   "dias": -25,
    "estado": "pasada",
    "race_id": "202608050311",
    "hora_jst": "15:45",
@@ -7217,7 +7223,7 @@
      ]
     ]
    },
-   "dias": -23,
+   "dias": -24,
    "estado": "pasada"
   },
   {
@@ -7242,7 +7248,7 @@
      ]
     ]
    },
-   "dias": -17,
+   "dias": -18,
    "estado": "pasada",
    "race_id": "202603030511",
    "hora_jst": "15:20",
@@ -7415,7 +7421,7 @@
      ]
     ]
    },
-   "dias": -16,
+   "dias": -17,
    "estado": "pasada",
    "race_id": "202608050611",
    "hora_jst": "15:40",
@@ -7606,7 +7612,7 @@
      ]
     ]
    },
-   "dias": -15,
+   "dias": -16,
    "estado": "pasada",
    "race_id": "202605050611",
    "hora_jst": "15:30",
@@ -7743,7 +7749,7 @@
      ]
     ]
    },
-   "dias": -10,
+   "dias": -11,
    "estado": "pasada",
    "race_id": "202608050711",
    "hora_jst": "15:40",
@@ -7861,7 +7867,7 @@
    "ficha": {
     "que_es": "Invitación internacional. La carrera con la que Japón se mide al resto del mundo en casa."
    },
-   "dias": -9
+   "dias": -10
   },
   {
    "id": "1c928af2dc",
@@ -7885,7 +7891,7 @@
      ]
     ]
    },
-   "dias": -9,
+   "dias": -10,
    "estado": "pasada"
   },
   {
@@ -7910,7 +7916,7 @@
      ]
     ]
    },
-   "dias": -9,
+   "dias": -10,
    "estado": "pasada",
    "race_id": "202608050812",
    "hora_jst": "16:15",
@@ -8101,7 +8107,7 @@
      ]
     ]
    },
-   "dias": -3,
+   "dias": -4,
    "estado": "pasada",
    "race_id": "202606050111",
    "hora_jst": "15:45",
@@ -8265,7 +8271,7 @@
      ]
     ]
    },
-   "dias": -3,
+   "dias": -4,
    "estado": "pasada",
    "race_id": "202609050111",
    "hora_jst": "15:30",
@@ -8442,7 +8448,7 @@
    "fecha": "2026-12-06",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1206champions.html",
    "anio": 2026,
-   "dias": -2,
+   "dias": -3,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -8615,7 +8621,7 @@
    "fecha": "2026-12-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1212chunichi.html",
    "anio": 2026,
-   "dias": 4,
+   "dias": 3,
    "estado": "cuadro_cerrado",
    "distancia": 2000,
    "superficie": "cesped",
@@ -8699,7 +8705,7 @@
     },
     {
      "caballo": "Shining Sword",
-     "jockey": "--",
+     "jockey": "S.Yoshimura",
      "entrenador": "M.NakauchidaRitto",
      "peso": "56.0",
      "sexo_edad": "5H",
@@ -8735,7 +8741,7 @@
     },
     {
      "caballo": "Namura Ahab",
-     "jockey": "--",
+     "jockey": "H.Matsumoto",
      "entrenador": "K.HasegawaRitto",
      "peso": "55.0",
      "sexo_edad": "5H",
@@ -8753,7 +8759,7 @@
     },
     {
      "caballo": "Meiner Celerius",
-     "jockey": "--",
+     "jockey": "K.Sameshima",
      "entrenador": "T.OkumuraMiho",
      "peso": "55.0",
      "sexo_edad": "6H",
@@ -8824,7 +8830,7 @@
    "fecha": "2026-12-13",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213capella.html",
    "anio": 2026,
-   "dias": 5,
+   "dias": 4,
    "estado": "cuadro_cerrado",
    "distancia": 1200,
    "superficie": "arena",
@@ -8890,7 +8896,7 @@
     },
     {
      "caballo": "Craspedia",
-     "jockey": "--",
+     "jockey": "K.Kawamata",
      "entrenador": "H.KawashimaRitto",
      "peso": "57.0",
      "sexo_edad": "4H",
@@ -8944,7 +8950,7 @@
     },
     {
      "caballo": "Don Amitie",
-     "jockey": "--",
+     "jockey": "K.Ogino",
      "entrenador": "T.KonnoRitto",
      "peso": "57.0",
      "sexo_edad": "6H",
@@ -8998,7 +9004,7 @@
     },
     {
      "caballo": "Mozu Nana Star",
-     "jockey": "--",
+     "jockey": "D.Shibata",
      "entrenador": "Y.YahagiRitto",
      "peso": "55.0",
      "sexo_edad": "4M",
@@ -9033,7 +9039,7 @@
    "fecha": "2026-12-13",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
    "anio": 2026,
-   "dias": 5,
+   "dias": 4,
    "estado": "cuadro_cerrado",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9108,7 +9114,7 @@
     },
     {
      "caballo": "Segno Regale",
-     "jockey": "--",
+     "jockey": "Y.Kawada",
      "entrenador": "H.KawashimaRitto",
      "peso": "55.0",
      "sexo_edad": "2F",
@@ -9117,7 +9123,7 @@
     },
     {
      "caballo": "Tapputi",
-     "jockey": "--",
+     "jockey": "K.Ikezoe",
      "entrenador": "I.OkadaRitto",
      "peso": "55.0",
      "sexo_edad": "2F",
@@ -9242,7 +9248,7 @@
    "fecha": "2026-12-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1219turquoise.html",
    "anio": 2026,
-   "dias": 11,
+   "dias": 10,
    "estado": "lejana",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9267,7 +9273,7 @@
    "fecha": "2026-12-20",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1220futurity.html",
    "anio": 2026,
-   "dias": 12,
+   "dias": 11,
    "estado": "cuadro_cerrado",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9467,7 +9473,7 @@
    "fecha": "2026-12-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1226hopeful.html",
    "anio": 2026,
-   "dias": 18,
+   "dias": 17,
    "estado": "lejana",
    "distancia": 2000,
    "superficie": "cesped",
@@ -9492,7 +9498,7 @@
    "fecha": "2026-12-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1226hanshin.html",
    "anio": 2026,
-   "dias": 18,
+   "dias": 17,
    "estado": "lejana",
    "distancia": 1400,
    "superficie": "cesped",
@@ -9524,7 +9530,7 @@
    "ficha": {
     "que_es": "El otro Grand Prix: cuadro votado por los aficionados y cierre del año. La carrera más vista del calendario japonés."
    },
-   "dias": 19
+   "dias": 18
   },
   {
    "id": "3dac49e093",
@@ -9534,7 +9540,7 @@
    "fecha": "2026-12-27",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1227arima.html",
    "anio": 2026,
-   "dias": 19,
+   "dias": 18,
    "estado": "lejana",
    "distancia": 2500,
    "superficie": "cesped",
@@ -9864,6 +9870,18 @@
    "seguido": false
   },
   {
+   "nombre": "Mikki Fight",
+   "historial": [],
+   "forma": [],
+   "menciones": 5,
+   "jockey": "K.Tosaki",
+   "perfil": "5H",
+   "victorias": 0,
+   "podios": 0,
+   "g1": 0,
+   "seguido": false
+  },
+  {
    "nombre": "G T Maika",
    "historial": [],
    "forma": [],
@@ -10027,18 +10045,6 @@
    "menciones": 4,
    "jockey": "M.Iwata",
    "perfil": "3C",
-   "victorias": 0,
-   "podios": 0,
-   "g1": 0,
-   "seguido": false
-  },
-  {
-   "nombre": "Mikki Fight",
-   "historial": [],
-   "forma": [],
-   "menciones": 4,
-   "jockey": "K.Tosaki",
-   "perfil": "5H",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -12202,6 +12208,9 @@
    "jockey": "M.Demuro",
    "perfil": "6H",
    "horse_id": "2020100896",
+   "padre": "Big Arthur Dam Anna Perenna D",
+   "entrenador": "Haruki Sugiyama Ritto Breeder",
+   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -12227,9 +12236,6 @@
    "jockey": "M.Demuro",
    "perfil": "4H",
    "horse_id": "2022105175",
-   "padre": "Kitasan Black Dam Reve de la",
-   "entrenador": "Takahisa Tezuka Miho Breeder",
-   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -14366,6 +14372,9 @@
    "jockey": "Y.Kawada",
    "perfil": "2F",
    "horse_id": "2024100638",
+   "padre": "Kitasan Black Dam Eolie Damsi",
+   "entrenador": "Takashi Saito Ritto Breeder D",
+   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -14741,7 +14750,7 @@
    "historial": [],
    "forma": [],
    "menciones": 0,
-   "jockey": "--",
+   "jockey": "S.Yoshimura",
    "perfil": "5H",
    "proxima": "1a4263e993",
    "victorias": 0,
@@ -14767,7 +14776,7 @@
    "historial": [],
    "forma": [],
    "menciones": 0,
-   "jockey": "--",
+   "jockey": "H.Matsumoto",
    "perfil": "5H",
    "proxima": "1a4263e993",
    "victorias": 0,
@@ -14780,7 +14789,7 @@
    "historial": [],
    "forma": [],
    "menciones": 0,
-   "jockey": "--",
+   "jockey": "K.Sameshima",
    "perfil": "6H",
    "proxima": "1a4263e993",
    "victorias": 0,
@@ -14910,7 +14919,7 @@
    "historial": [],
    "forma": [],
    "menciones": 0,
-   "jockey": "--",
+   "jockey": "K.Ogino",
    "perfil": "6H",
    "proxima": "5bbf972839",
    "victorias": 0,
@@ -15027,7 +15036,7 @@
    "historial": [],
    "forma": [],
    "menciones": 0,
-   "jockey": "--",
+   "jockey": "Y.Kawada",
    "perfil": "2F",
    "proxima": "2aac9f86c7",
    "victorias": 0,
@@ -16625,7 +16634,8 @@
     "Chant des Vagues",
     "Revontulet",
     "Yo Hin",
-    "Lucido"
+    "Lucido",
+    "Meiner Celerius"
    ],
    "historial": [],
    "proximas": [
@@ -16673,6 +16683,11 @@
      "carrera": "cde4b199f1",
      "caballo": "Lucido",
      "fecha": "2026-11-29"
+    },
+    {
+     "carrera": "1a4263e993",
+     "caballo": "Meiner Celerius",
+     "fecha": "2026-12-12"
     }
    ],
    "pct": 0,
@@ -16957,7 +16972,8 @@
     "Idomu",
     "G T Darling",
     "Daishin Pisces",
-    "Mystery Way"
+    "Mystery Way",
+    "Namura Ahab"
    ],
    "historial": [],
    "proximas": [
@@ -16985,6 +17001,11 @@
      "carrera": "a376dfd3d2",
      "caballo": "Mystery Way",
      "fecha": "2026-11-08"
+    },
+    {
+     "carrera": "1a4263e993",
+     "caballo": "Namura Ahab",
+     "fecha": "2026-12-12"
     }
    ],
    "pct": 0,
@@ -17344,6 +17365,11 @@
      "carrera": "73b2df14b7",
      "caballo": "Wilson Tesoro",
      "fecha": "2026-12-06"
+    },
+    {
+     "carrera": "2aac9f86c7",
+     "caballo": "Segno Regale",
+     "fecha": "2026-12-13"
     }
    ],
    "pct": 0,
@@ -17385,6 +17411,7 @@
     "Sehzade",
     "Namura Clara",
     "Shonan Magma",
+    "Shining Sword",
     "Tanta Felicia"
    ],
    "historial": [],
@@ -17438,6 +17465,11 @@
      "carrera": "7338dd2850",
      "caballo": "Shonan Magma",
      "fecha": "2026-12-05"
+    },
+    {
+     "carrera": "1a4263e993",
+     "caballo": "Shining Sword",
+     "fecha": "2026-12-12"
     },
     {
      "carrera": "2aac9f86c7",
@@ -17993,7 +18025,8 @@
     "Bright Script",
     "Shonan Banrai",
     "Vogel",
-    "Tenka Jo"
+    "Tenka Jo",
+    "Tapputi"
    ],
    "historial": [],
    "proximas": [
@@ -18056,6 +18089,11 @@
      "carrera": "73b2df14b7",
      "caballo": "Tenka Jo",
      "fecha": "2026-12-06"
+    },
+    {
+     "carrera": "2aac9f86c7",
+     "caballo": "Tapputi",
+     "fecha": "2026-12-13"
     }
    ],
    "pct": 0,
@@ -18629,7 +18667,8 @@
     "Keep Calm",
     "La Belle Scene",
     "Don in the Mood",
-    "Brave Rocker"
+    "Brave Rocker",
+    "Don Amitie"
    ],
    "historial": [],
    "proximas": [
@@ -18667,6 +18706,11 @@
      "carrera": "73b2df14b7",
      "caballo": "Don in the Mood",
      "fecha": "2026-12-06"
+    },
+    {
+     "carrera": "5bbf972839",
+     "caballo": "Don Amitie",
+     "fecha": "2026-12-13"
     }
    ],
    "pct": 0,
@@ -18679,7 +18723,8 @@
    "podios": 0,
    "g1": 0,
    "caballos": [
-    "Vermicelles"
+    "Vermicelles",
+    "Craspedia"
    ],
    "historial": [],
    "proximas": [
@@ -18687,6 +18732,11 @@
      "carrera": "9229cfd02b",
      "caballo": "Vermicelles",
      "fecha": "2026-10-04"
+    },
+    {
+     "carrera": "5bbf972839",
+     "caballo": "Craspedia",
+     "fecha": "2026-12-13"
     }
    ],
    "pct": 0,
@@ -19496,39 +19546,24 @@
    "podios": 0,
    "g1": 0,
    "caballos": [
-    "Shining Sword",
     "Celesta",
-    "Namura Ahab",
-    "Meiner Celerius",
     "Libyan Glass",
     "Ecoro Azel",
-    "Craspedia",
     "Gale Rider",
-    "Don Amitie",
     "Hiruno de Gaulle",
-    "Mozu Nana Star",
-    "Segno Regale"
+    "Tiaraed",
+    "Rapturous",
+    "Rouge Sereno",
+    "Nishino Franken",
+    "Figlio Solare",
+    "Hoki Fuji",
+    "Resolutio"
    ],
    "historial": [],
    "proximas": [
     {
      "carrera": "1a4263e993",
-     "caballo": "Shining Sword",
-     "fecha": "2026-12-12"
-    },
-    {
-     "carrera": "1a4263e993",
      "caballo": "Celesta",
-     "fecha": "2026-12-12"
-    },
-    {
-     "carrera": "1a4263e993",
-     "caballo": "Namura Ahab",
-     "fecha": "2026-12-12"
-    },
-    {
-     "carrera": "1a4263e993",
-     "caballo": "Meiner Celerius",
      "fecha": "2026-12-12"
     },
     {
@@ -19543,37 +19578,12 @@
     },
     {
      "carrera": "5bbf972839",
-     "caballo": "Craspedia",
-     "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "5bbf972839",
      "caballo": "Gale Rider",
      "fecha": "2026-12-13"
     },
     {
      "carrera": "5bbf972839",
-     "caballo": "Don Amitie",
-     "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "5bbf972839",
      "caballo": "Hiruno de Gaulle",
-     "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "5bbf972839",
-     "caballo": "Mozu Nana Star",
-     "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "2aac9f86c7",
-     "caballo": "Segno Regale",
-     "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "2aac9f86c7",
-     "caballo": "Tapputi",
      "fecha": "2026-12-13"
     },
     {
@@ -19615,6 +19625,26 @@
      "carrera": "fad78c74b5",
      "caballo": "Red Reverie",
      "fecha": "2026-12-20"
+    }
+   ],
+   "pct": 0,
+   "seguido": false
+  },
+  {
+   "nombre": "D.Shibata",
+   "montas": 0,
+   "victorias": 0,
+   "podios": 0,
+   "g1": 0,
+   "caballos": [
+    "Mozu Nana Star"
+   ],
+   "historial": [],
+   "proximas": [
+    {
+     "carrera": "5bbf972839",
+     "caballo": "Mozu Nana Star",
+     "fecha": "2026-12-13"
     }
    ],
    "pct": 0,

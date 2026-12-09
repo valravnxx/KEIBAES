@@ -1,6 +1,21 @@
 {
  "noticias": [
   {
+   "id": "n4467",
+   "titular_en": "\"I'm glad he could sign off with a victory,\" Ombudsman shows his class in G1 Japan Cup triumph 57 min",
+   "fecha_texto": "2026-11-29 13:14",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4467",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "«Me alegra que haya podido despedirse con una victoria», Ombudsman muestra su clase en el triunfo del G1 Japan Cup",
+   "resumen": "El favorito Ombudsman se impuso con claridad en el G1 Japan Cup -la prueba internacional de referencia en el calendario otoñal japonés-, culminando su carrera con un premio millonario. El vencedor del año pasado, Calandagan, ocupó la segunda posición en esta última actuación del campeón europeo.",
+   "texto": "«Me alegra que haya podido despedirse con una victoria», Ombudsman muestra su clase en la victoria del G1 Japan Cup\n\nOmbudsman, partido como favorito, desplegó una aceleración decisiva en la recta de meta para vencer en el G1 Japan Cup -la carrera internacional de referencia del otoño sobre 2.400 metros- de manera imponente, demostrando los motivos por los que fue coronado como el Caballo del Año en Europa esta temporada. Además de los 500 millones de yenes destinados al ganador, se embolsó un bonus de 5 millones de dólares (aproximadamente 800 millones de yenes). El vencedor del año pasado y segundo favorito, Calandagan, concluyó en segunda posición, mientras que el tercer favorito cruzó la meta a continuación.\n\nTras la prueba, William Buick declaró con una sonrisa: «El viaje transcurrió muy bien y su estado tras llegar a Japón era excelente. Salió rápido y aseguró una buena posición. Una vez que se abrió hueco en la recta, su aceleración fue exactamente la que cabe esperar de un campeón. Esta era su última carrera, así que estoy encantado de que haya podido concluir su trayectoria con una victoria. Es un caballo muy especial en mi carrera».",
+   "caballos": [
+    "Ombudsman",
+    "Calandagan"
+   ]
+  },
+  {
    "id": "n4466",
    "titular_en": "Ombudsman crowned G1 Japan Cup champion with commanding victory in career finale 1 hrs",
    "fecha_texto": "2026-11-29 13:11",
