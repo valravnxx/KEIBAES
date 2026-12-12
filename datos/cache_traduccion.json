@@ -5386,5 +5386,25 @@
    "Danon Legend"
   ],
   "categoria": "cria"
+ },
+ "1bbd81d30b139023": {
+  "titular": "«Los 2.000 metros le van a la perfección», Reichsadler logra su primera victoria en carreras de grupo en el G3 Chunichi Shimbun Hai",
+  "resumen": "Reichsadler se impuso en el G3 Chunichi Shimbun Hai para conseguir su primera victoria en una prueba con Grado -máxima categoría de la escala competitiva-. El jockey Christophe Lemaire firmó una excelente actuación a pesar de haber sufrido un incidente antes de comenzar la jornada.",
+  "texto": "«Los 2.000 metros le van a la perfección», Reichsadler logra su primera victoria en carreras de grupo en el G3 Chunichi Shimbun Hai\n\nReichsadler, el segundo favorito, se situó hacia la mitad del pelotón por el exterior antes de avanzar hasta la tercera posición al llegar a la cuarta curva. Tomó el liderato justo después de coronar la cuesta y aguantó la fuerte carga final de sus rivales para asegurar su primera victoria en una carrera de grupo -pruebas del circuito principal con estatus de Grado- en el G3 Chunichi Shimbun Hai.\n\n, el 16º favorito, terminó segundo, mientras que Lady Value, la 12ª favorita, ocupó el tercer puesto. La apuesta trifecta repartió la elevada cifra de 1.038.420 yenes.\n\nEl jockey Christophe Lemaire, que había caído de su caballo durante el desfile previo a la carrera en el previo Tsuwabuki Sho y fue sustituido en la 10ª carrera mientras se sometía a revisiones médicas, firmó una excelente monta sin mostrar señales de verse afectado por el incidente. Elogió a su sulky -nota: montura-, señalando: «Se portó bien en los Foo -nota: cajones de salida- y arrancó muy bien. Pude asegurar una buena posición y se mantuvo relajado durante toda la carrera. Cuando el grupo se estiró en la recta trasera, pudo avanzar a una mejor posición manteniendo su propio ritmo. No aceleró de forma especialmente brusca en la recta, pero mantuvo un buen ritmo hasta la meta. La distancia de 2.000 metros le va a la perfección. Fue tercero en el G1 Shuka Sho -el St. Leger japonés para yeguas-»",
+  "caballos": [
+   "Reichsadler",
+   "Lady Value"
+  ],
+  "categoria": "jra"
+ },
+ "51bd6dc5e68a3e75": {
+  "titular": "Reichsadler consigue su primera victoria en stakes de grupo en el G3 Chunichi Shimbun Hai",
+  "resumen": "Reichsadler se impuso en el G3 Chunichi Shimbun Hai disputado en el Chukyo Racecourse bajo la monta de Christophe Lemaire. El potro de tres años logró así su primera victoria en una carrera de grupo -pruebas de máxima categoría del circuito-.",
+  "texto": "El G3 Chunichi Shimbun Hai -carrera de Grupo 3 que forma parte de la escala de máxima graduación en Japón- se disputó en el Chukyo Racecourse el día 12. Reichsadler (potro de 3 años, segundo favorito), montado por Christophe Lemaire, siguió el ritmo del pelotón antes de tomar el liderato en la recta y distanciarse para ganar por 1 y 3/4 cuerpos sobre [Horse] (caballo de 7 años, 16º favorito), que protagonizó una fuerte carga tardía desde el fondo. El tiempo ganador fue de 1:58.1.\n\nLady Value (yegua de 5 años, 12ª favorita) terminó a otro cuello de distancia en tercer lugar. Mientras tanto, el favorito de la carrera, [Horse], quedó fuera de los puestos de honor.",
+  "caballos": [
+   "Reichsadler",
+   "Lady Value"
+  ],
+  "categoria": "jra"
  }
 }

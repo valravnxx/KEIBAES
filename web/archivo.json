@@ -1,6 +1,35 @@
 {
  "noticias": [
   {
+   "id": "n4483",
+   "titular_en": "Dragon Phantom looks promising ahead of debut at Hanshin 04 Dec 2026 22:05",
+   "fecha_texto": "2026-12-04 22:05",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4483",
+   "medio": "netkeiba",
+   "categoria": "cria",
+   "titular": "Dragon Phantom apunta maneras antes de su debut en Hanshin",
+   "resumen": "El potrillo de dos años Dragon Phantom debutará este sábado en una prueba sobre 2.000 metros en el Hanshin Racecourse tras dejar buenas sensaciones en los entrenamientos. Fue adquirido por 220 millones de yenes en la Chiba Thoroughbred Sale y destaca por su progresiva evolución en los centros de trabajo de la JRA -la Asociación Japonesa de Carreras-.",
+   "texto": "Dragon Phantom, un potrillo de dos años que se dispone a debutar en la quinta carrera del sábado en el Hanshin Racecourse sobre una distancia de 2.000 metros en hierba, ha mostrado señales alentadoras en los entrenamientos. Su origen apunta a un rendimiento de alta categoría, al ser hijo de States.\n\nTambién acaparó una atención considerable en la Chiba Thoroughbred Sale de este año, donde fue adquirido por una cifra récord de 220 millones de JPY (impuestos excluidos).\n\nHa marcado algunos tiempos impresionantes desde su llegada a la cuadra y ha continuado mostrando destellos de su capacidad en los entrenamientos en pareja. En una sesión matinal en la pista de fibra de madera del Ritto Training Center -el centro de entrenamiento principal de la JRA en la región occidental-, se acopló con suavidad durante las primeras fases antes de cambiar de tranco en la recta y acelerar con una zancada fluida y coordinada. Cubrió seis furlongs en 83,0 segundos, con parciales de 37,2 y 11,8, superando con comodidad a su compañero de trabajo Ergosphere en cuanto a respuesta.\n\nEl cuidador Katayama reconoció que el potro todavía tiene margen de maduración, al señalar: «Su físico aún es algo inmaduro y, aun cuando corre, a veces muestra signos de cierta inmadurez». No obstante, se mostró impresionado por la aptitud natural del ejemplar. «Nos hemos tomado nuestro tiempo con su entrenamiento y ya está listo para debutar». Tras una preparación paciente y minuciosa, este cotizado prospecto se dispone por fin a dar sus primeros pasos en el hipódromo.",
+   "caballos": [
+    "Dragon Phantom",
+    "Ergosphere"
+   ]
+  },
+  {
+   "id": "n4482",
+   "titular_en": "Lord Couronne seeks third-time-lucky breakthrough in G1 Champions Cup 04 Dec 2026 22:00",
+   "fecha_texto": "2026-12-04 22:00",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4482",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Lord Couronne busca su primera victoria en el G1 Champions Cup al tercer intento",
+   "resumen": "Lord Couronne afronta su tercer intento en el máximo nivel tras una sólida victoria en su carrera de preparación. Su entorno confía en sus opciones a pesar de medirse por primera vez a un trazado de ول de giro a la izquierda en la máxima categoría.",
+   "texto": "¿Logrará finalmente capturar un título de G1 en su tercer intento? En sus dos apariciones previas al máximo nivel, no ha podido superar el elevado nivel de competencia. En el February Stakes -el G1 de la JRA sobre la arena de Tokyo-, se enfrentó a un desarrollo difícil y se quedó sin fuelle en los compases finales, concluyendo en una decepcionante undécima posición. También partió como segundo favorito en el Teio Sho -una de las grandes pruebas de la NAR, el circuito provincial- del pasado mes de julio, pero le costó dejarse ver en la recta de meta y terminó sexto.\n\nNo obstante, su calidad es innegable, como demuestra su sobresaliente registro de tres victorias, tres segundos y otros tantos terceros puestos -sin salir jamás de los tres primeros- en pruebas de G2 y G3. En el Miyako Stakes -carrera de preparación del circuito de la JRA para la división de velocidad y media distancia en arena-, su última carrera previa, firmó una actuación dominante para derrotar a sus rivales y volver a subrayar su categoría. El entrenador Hirofumi Shii declaró: «Terminó con mucha energía tras su última carrera y estaba lo suficientemente en forma como para reanudar los entrenamientos casi de inmediato. El jockey Ryusei Sakai comprobó sus movimientos en un entrenamiento hace una semana y todo ha ido según lo previsto». El técnico se muestra satisfecho con la marcha de la preparación.\n\nA pesar de su sólido historial en el Kyoto Racecourse -uno de los principales escenarios de la JRA-, algunos han cuestionado si podrá rendir al mismo nivel en una pista de giro a la izquierda. Sin embargo, su entorno no se muestra preocupado. «Ya ha logrado buenos resultados en carreras de la NAR -circuito de carreras provinciales con diferentes configuraciones de pista-, así que correr hacia la izquierda no será un problema. La distancia y el Chukyo Racecourse tampoco plantearán inconvenientes», afirmó Shii, expresando su confianza ante las condiciones de la prueba.\n\nposee la categoría para competir al máximo nivel en una carrera de G1. «Para ser sincero, tengo la sensación de que le falta un poco de lo necesario. Hemos probado varias cosas para solucionar eso. Cuando ganas, todo tiende a encajar», señaló el entrenador. Tras haber hecho todo lo posible en la preparación, sus responsables dejarán ahora el resto en manos del destino.",
+   "caballos": [
+    "Lord Couronne"
+   ]
+  },
+  {
    "id": "n4481",
    "titular_en": "Mikki Fight looks in top form as he targets first JRA G1 victory in G1 Champions Cup 04 Dec 2026 21:54",
    "fecha_texto": "2026-12-04 21:54",
