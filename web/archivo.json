@@ -1,6 +1,60 @@
 {
  "noticias": [
   {
+   "id": "n4491",
+   "titular_en": "Three JRA racecourses host racing this weekend, headlined by G1 Hanshin Juvenile Fillies and Hong Kong International Races 07 Dec 2026 23:45",
+   "fecha_texto": "2026-12-07 23:45",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4491",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "Tres hipódromos de la JRA albergan carreras este fin de semana, encabezados por el G1 Hanshin Juvenile Fillies y las Hong Kong International Races",
+   "resumen": "Tres recintos de la JRA acogerán carreras este fin de semana con el G1 Hanshin Juvenile Fillies como prueba más destacada. Además, nueve caballos entrenados por la JRA competirán en las Hong Kong International Races en Sha Tin.",
+   "texto": "Racing will take place at three JRA racecourses this weekend: Nakayama, Hanshin and Chukyo. A total of three graded stakes races are scheduled.\n\nEl G1 Hanshin Juvenile Fillies, la prueba de máximo nivel -el G1 que designa a la mejor potranca de dos años-, se celebra en el Hanshin Racecourse el domingo 13 de diciembre. Entre los participantes previstos se encuentran G T Maika (potranca de 2 años), que permanece imbatida tras dos salidas, incluida su victoria en el Chukyo Nisai Stakes, y Pulvinar (potranca de 2 años), que también presume de un historial invicto de dos triunfos, destacado por su éxito en el [nombre de carrera truncado en original].\n\nEl Capella Stakes (G3) se celebrará en el Nakayama Racecourse. Entre los corredores previstos figuran Dragon Welds (potro de 4 años), que encadena cuatro victorias consecutivas que incluyen triunfos en el Tokyo Sprint y el Korea Sprint; el tresañero Ecoro Reve (potro de 3 años), ganador del Muromachi Stakes; y Yamanin Cerchi (potro de 4 años), que fue segundo en el Tokyo Hai en su última actuación.\n\nEl Chunichi Shimbun Hai (G3) tendrá lugar en el Chukyo Racecourse. Entre los probables participantes se encuentran Reichsadler (potro de 3 años), que terminó tercero en el G1 NHK Mile Cup -la prueba clásica para potros y potrancas de tres años sobre la milla-; Ora Farrel (potro de 4 años), que buscará mejorar su octava plaza en el G1 Tenno Sho (Autumn) -la prestigiosa prueba de G1 abierta a caballos de edad-; y Ask Sexy [nombre truncado en original].\n\nPor su parte, las Hong Kong International Races se celebrarán en el Sha Tin Racecourse de Hong Kong el domingo 13 de diciembre. Un total de nueve caballos entrenados por la JRA tienen previsto competir entre el Hong Kong Sprint, el Hong Kong Mile y el Hong Kong Cup. Habrá apuestas de la JRA disponibles para las tres carreras.",
+   "caballos": [
+    "G T Maika",
+    "Pulvinar",
+    "Dragon Welds",
+    "Ecoro Reve",
+    "Yamanin Cerchi",
+    "Reichsadler",
+    "Ora Farrel",
+    "Ask Sexy"
+   ]
+  },
+  {
+   "id": "n4490",
+   "titular_en": "Pulvinar headlines leading contenders for G1 Hanshin Juvenile Fillies 07 Dec 2026 23:34",
+   "fecha_texto": "2026-12-07 23:34",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4490",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Pulvinar encabeza a los principales favoritos para el G1 Hanshin Juvenile Fillies",
+   "resumen": "Pulvinar y G T Maika se perfilan como las principales aspirantes en el G1 Hanshin Juvenile Fillies tras sus victorias previos. La prueba de dos años reunirá a destacadas potrancas el próximo 7 de diciembre de 2026 en Hanshin Racecourse.",
+   "texto": "",
+   "caballos": [
+    "Pulvinar",
+    "G T Maika",
+    "City of Dream",
+    "Lukewarm",
+    "Rose"
+   ]
+  },
+  {
+   "id": "n4488",
+   "titular_en": "Mikki Fight claims first JRA G1 victory under Keita Tosaki in thrilling G1 Champions Cup finish 06 Dec 2026 20:37",
+   "fecha_texto": "2026-12-06 20:37",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4488",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Mikki Fight logra su primera victoria en un G1 de la JRA bajo la monta de Keita Tosaki en un emocionante final del G1 Champions Cup",
+   "resumen": "Mikki Fight se impuso en el G1 Champions Cup tras una intensa llegada de tres caballos en la recta final. El favorito de cinco años logró así su primer triunfo en la máxima categoría de la Japan Racing Association.",
+   "texto": "",
+   "caballos": [
+    "Mikki Fight",
+    "mancer"
+   ]
+  },
+  {
    "id": "n4460",
    "titular_en": "1 Les Yeux Noirs, daughter of Kitasan Black and Almond Eye, set for debut 669 views",
    "fecha_texto": "2026-12-06 14:22",
