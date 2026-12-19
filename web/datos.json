@@ -1,6 +1,6 @@
 {
  "version": 2,
- "actualizado": "2026-12-18T11:18:15+00:00",
+ "actualizado": "2026-12-19T10:46:40+00:00",
  "noticias": [
   {
    "id": "n4413",
@@ -532,6 +532,92 @@
    ]
   },
   {
+   "id": "n4539",
+   "titular_en": "Masquerade Ball shows strong finishing speed in key trackwork ahead of G1 Arima Kinen debut 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4539",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Masquerade Ball muestra una fuerte velocidad final en un entrenamiento clave antes de su debut en el G1 Arima Kinen",
+   "resumen": "Masquerade Ball completó un ensayo en el Miho Training Center de cara a su debut en el G1 Arima Kinen -la prueba de G1 de fin de año elegida por votación popular-. El preparador Takahisa Tezuka señaló que aún debe resolver el problema de su tendencia a cambiar de mano en las curvas a derechas.",
+   "texto": "Masquerade Ball muestra una fuerte velocidad final en un entrenamiento clave antes de su debut en el G1 Arima Kinen -la prueba de G1 de fin de año elegida por votación popular-.\n\nTrabajó en un grupo de tres caballos en la pista de viruta de madera del Miho Training Center el 17 de diciembre. Con Filius estableciendo el ritmo, se acomodó cómodamente en segunda posición durante las primeras etapas de la sesión. En la recta, se situó junto a Filius por el interior y remató con fuerza en un entrenamiento centrado en su velocidad final. Cronometró seis furlongs en 82,6 segundos, con tiempos parciales de 37,0 y 11,7, finalizando a la par de Filius y 1 y 1/2 cuerpos por delante de Ravel.\n\nSus resultados han disminuido considerablemente en comparación con el año pasado, y en esta ocasión se enfrenta al desafío adicional de correr en una pista a derechas, lo cual ha sido motivo de preocupación. El entrenador Takahisa Tezuka explicó: \"Ha pasado un tiempo desde la última vez que trabajó en una pista a derechas. Tiende a cambiar a la mano izquierda en los giros si no lleva anteojeras. Estoy considerando ponérselas la semana que viene, pero todavía no he tomado una decisión\". El asunto sigue sin resolverse.\n\nSin embargo, Tezuka se mostró animado por el estado actual del caballo y declaró: «Esto ha sido más que suficiente para un entrenamiento a una semana de la carrera. Para él, el tipo de movimiento que ha mostrado hoy es lo que consideramos un entrenamiento adecuado. Las condiciones no están necesariamente a su favor, pero está en buena forma, así que queremos correr con él. Además, se ha vuelto más fuerte físicamente». Si logra superar los problemas pendientes en su último entrenamiento, Masquerade Ball podría estar en disposición de brindar el regreso que sus aficionados llevan tiempo esperando.",
+   "caballos": [
+    "Masquerade Ball",
+    "Filius",
+    "Ravel"
+   ]
+  },
+  {
+   "id": "n4538",
+   "titular_en": "Croix du Nord with Christian Demuro shows signs of improvement in strong trackwork ahead of G1 Arima Kinen 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4538",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Croix du Nord muestra mejoría con Cristian Demuro en un fuerte entrenamiento de cara al G1 Arima Kinen",
+   "resumen": "Croix du Nord completó un sólido entrenamiento en el Ritto Training Center de cara al G1 Arima Kinen -la prueba de gran premio de fin de año decidida por votación popular-. El jinete Cristian Demuro y el entrenador mostraron su satisfacción con la evidente evolución física y mental del caballo.",
+   "texto": "",
+   "caballos": [
+    "Croix du Nord",
+    "Sound"
+   ]
+  },
+  {
+   "id": "n4537",
+   "titular_en": "G1 Champions Cup winner W Heart Bond retires from racing career and joins broodmare band 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4537",
+   "medio": "netkeiba",
+   "categoria": "cria",
+   "titular": "W Heart Bond, ganadora del G1 Champions Cup, se retira de la competición y pasa a la cría",
+   "resumen": "W Heart Bond, ganadora del G1 Champions Cup (prueba reina de la JRA sobre arena), ha sido retirada de la competición tras detectarse fatiga en sus extremidades. La yegua concluye su campaña con siete victorias en once salidas y comenzará su faceta como madre reproductora.",
+   "texto": "W Heart Bond, ganadora del G1 Champions Cup -la prueba reina de la JRA sobre arena-, ha sido retirada de la competición y comenzará su carrera como yegua de cría. Su grupo de propietarios, Silk Horse Club, anunció la decisión en su sitio web oficial el 17 de diciembre.\n\nTras su última participación, los reconocimientos médicos no revelaron fracturas ni otras lesiones graves, pero se constató que sufría fatiga en las extremidades. Dado que le resultaría difícil regresar a la competición antes de la fecha límite de retirada fijada para finales de marzo -momento en el que las yeguas de su edad deben abandonar las pistas según el reglamento de la JRA-, se tomó la decisión de retirarla. Su última aparición se produjo en el G1 Champions Cup, donde finalizó en decimotercera posición. Se retira con un historial de siete victorias en once carreras, incluidas dos victorias en pruebas de Grado.",
+   "caballos": [
+    "W Heart Bond"
+   ]
+  },
+  {
+   "id": "n4536",
+   "titular_en": "Rachel King returns to Australia after shoulder injury worsens 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4536",
+   "medio": "netkeiba",
+   "categoria": "jockeys",
+   "titular": "Rachel King regresa a Australia tras empeorar su lesión en el hombro",
+   "resumen": "La jockey Rachel King ha acortado su estancia en Japón y regresará a Australia debido a una lesión en el hombro izquierdo. Tras someterse a pruebas médicas, se le ha diagnosticado un quiste con inflamación en la articulación.",
+   "texto": "La jockey Rachel King regresará a Australia de forma temporal, alterando sus planes iniciales, debido a que los dolores en su hombro izquierdo —que notó por primera vez tras competir en el Hanshin Racecourse— se han agravado notablemente. Una resonancia magnética realizada en un hospital local reveló la presencia de un quiste en la articulación junto con inflamación.\n\nKing deberá someterse a una nueva revisión médica el 22 de diciembre, por lo que no podrá competir los días 19 y 20 de diciembre. Su licencia temporal de corta duración para montar en Japón —que le otorga la JRA [Japan Racing Association] para competir legalmente en el circuito nipón— tenía vigencia inicial del 12 al 22 de diciembre.",
+   "caballos": []
+  },
+  {
+   "id": "n4531",
+   "titular_en": "Forever Young works strongly in company ahead of final career start in G1 Tokyo Daishoten 17 Dec 2026 21:55",
+   "fecha_texto": "2026-12-17 21:55",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4531",
+   "medio": "netkeiba",
+   "categoria": "nar",
+   "titular": "Forever Young se ejercita con fuerza en grupo antes de su última actuación en el G1 Tokyo Daishoten",
+   "resumen": "Forever Young completó un fuerte entrenamiento en el Ritto Training Center de cara a su despedida de los hipódromos en el G1 Tokyo Daishoten. El equipo busca una última victoria tras su quinta plaza en el US G1 Breeders' Cup Classic.",
+   "texto": "Forever Young, que se prepara para disputar la última carrera de su campaña, trabajó por el interior de un grupo de tres caballos en la pista de fibra de madera del Ritto Training Center el 16 de diciembre, marcando seis furlongs en 80,6 segundos, con parciales de 35,6 y 11,4, antes del G1 Tokyo Daishoten -prueba de máxima escala del circuito nacional-. Cruzó la meta medio cuerpo por delante de Green, situado en el centro.\n\nEl cuidador Araki explicó: \"Tiende a apartarse de sus compañeros de entrenamiento y a perder la concentración una vez que se pone al frente, así que planeamos la sesión para evitar que eso ocurriera. Queríamos que realizara un esfuerzo sólido y fue positivo que se mantuviera junto a los demás hasta el final\".\n\nCon la intención de resarcirse tras finalizar quinto en el US G1 Breeders' Cup Classic -la prestigiosa prueba norteamericana de máxima categoría- mientras intentaba defender su corona, Forever Young apunta ahora a una última victoria. \"Está más relajado que cuando estábamos en EE. UU. Eso es positivo, pero con el clima más frío lleva un poco más de peso del habitual. Normalmente, incluso cuando queremos que se mantenga junto a sus compañeros hasta el final, se escapa. Siento que aún necesita dar otro paso adelante. Veremos cuánto mejora a partir de este entrenamiento\". Con una victoria adecuada a su trayectoria a la vista en su última carrera, el equipo intensificará ahora los preparativos para la gran cita.",
+   "caballos": [
+    "Forever Young",
+    "Green"
+   ]
+  },
+  {
+   "id": "n4530",
+   "titular_en": "Satono Hakumai impresses with effortless final trackwork ahead of G1 Asahi Hai Futurity Stakes 17 Dec 2026 21:49 JRA",
+   "fecha_texto": "2026-12-17 21:49",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4530",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Satono Hakumai impresiona en su último entrenamiento antes del G1 Asahi Hai Futurity Stakes",
+   "resumen": "Satono Hakumai completó su último entrenamiento en el Miho Training Center de cara al G1 Asahi Hai Futurity Stakes. Su entrenador, Makoto Saito, se mostró satisfecho con el estado del potro.",
+   "texto": "Satono Hakumai impresionó con un entrenamiento sin esfuerzo en la pista cuesta arriba del Miho Training Center el 16 de diciembre, marcando cuatro furlongs en 52.6 segundos, con parciales de 38.7 y 11.8, y se muestra listo para el G1 Asahi Hai Futurity Stakes -una de las pruebas reinas para potros de dos años en Japón-. El entrenador Makoto Saito se mostró muy satisfecho con el esfuerzo y declaró: \"Lo hizo con facilidad. Sus ganas de avanzar han aumentado con cada salida, pero sabe cuándo activarse y desactivarse. No tengo ninguna queja sobre él en este momento\".\n\nTras ganar su debut en una pista pesada por la lluvia, Satono Hakumai terminó segundo en su anterior salida, el Saudi Arabia Royal Cup -carrera de Grado 3 incluida en la selecta vía hacia las grandes citas juveniles-, tras encontrar un hueco estrecho por el interior en la recta de llegada. Saito expresó su confianza en su pupilo al señalar: \"Puede con el terreno blando, se acopla bien y tiene un fuerte espíritu competitivo. No se altera, así que creo que el transporte tampoco será un problema. Está bastante desarrollado para su edad y en buena forma, así que espero con ilusión la carrera\".",
+   "caballos": [
+    "Satono Hakumai"
+   ]
+  },
+  {
    "id": "n4527",
    "titular_en": "Kyoko Maekawa's Historic G1 Win and What Comes Next for Japanese Racing 14 hrs",
    "fecha_texto": "2026-12-17 21:15",
@@ -825,95 +911,9 @@
     "Ka Ying Rising",
     "Crimson Flash"
    ]
-  },
-  {
-   "id": "n4508",
-   "titular_en": "\"2,000 metres suits him perfectly,\" Reichsadler claims first graded stakes victory in G3 Chunichi Shimbun Hai 9 hrs",
-   "fecha_texto": "2026-12-12 11:41",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4508",
-   "medio": "netkeiba",
-   "categoria": "jra",
-   "titular": "«Los 2.000 metros le van a la perfección», Reichsadler logra su primera victoria en carreras de grupo en el G3 Chunichi Shimbun Hai",
-   "resumen": "Reichsadler se impuso en el G3 Chunichi Shimbun Hai para conseguir su primera victoria en una prueba con Grado -máxima categoría de la escala competitiva-. El jockey Christophe Lemaire firmó una excelente actuación a pesar de haber sufrido un incidente antes de comenzar la jornada.",
-   "texto": "«Los 2.000 metros le van a la perfección», Reichsadler logra su primera victoria en carreras de grupo en el G3 Chunichi Shimbun Hai\n\nReichsadler, el segundo favorito, se situó hacia la mitad del pelotón por el exterior antes de avanzar hasta la tercera posición al llegar a la cuarta curva. Tomó el liderato justo después de coronar la cuesta y aguantó la fuerte carga final de sus rivales para asegurar su primera victoria en una carrera de grupo -pruebas del circuito principal con estatus de Grado- en el G3 Chunichi Shimbun Hai.\n\n, el 16º favorito, terminó segundo, mientras que Lady Value, la 12ª favorita, ocupó el tercer puesto. La apuesta trifecta repartió la elevada cifra de 1.038.420 yenes.\n\nEl jockey Christophe Lemaire, que había caído de su caballo durante el desfile previo a la carrera en el previo Tsuwabuki Sho y fue sustituido en la 10ª carrera mientras se sometía a revisiones médicas, firmó una excelente monta sin mostrar señales de verse afectado por el incidente. Elogió a su sulky -nota: montura-, señalando: «Se portó bien en los Foo -nota: cajones de salida- y arrancó muy bien. Pude asegurar una buena posición y se mantuvo relajado durante toda la carrera. Cuando el grupo se estiró en la recta trasera, pudo avanzar a una mejor posición manteniendo su propio ritmo. No aceleró de forma especialmente brusca en la recta, pero mantuvo un buen ritmo hasta la meta. La distancia de 2.000 metros le va a la perfección. Fue tercero en el G1 Shuka Sho -el St. Leger japonés para yeguas-»",
-   "caballos": [
-    "Reichsadler",
-    "Lady Value"
-   ]
-  },
-  {
-   "id": "n4507",
-   "titular_en": "Reichsadler claims first graded stakes victory in G3 Chunichi Shimbun Hai 9 hrs",
-   "fecha_texto": "2026-12-12 11:41",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4507",
-   "medio": "netkeiba",
-   "categoria": "jra",
-   "titular": "Reichsadler consigue su primera victoria en stakes de grupo en el G3 Chunichi Shimbun Hai",
-   "resumen": "Reichsadler se impuso en el G3 Chunichi Shimbun Hai disputado en el Chukyo Racecourse bajo la monta de Christophe Lemaire. El potro de tres años logró así su primera victoria en una carrera de grupo -pruebas de máxima categoría del circuito-.",
-   "texto": "El G3 Chunichi Shimbun Hai -carrera de Grupo 3 que forma parte de la escala de máxima graduación en Japón- se disputó en el Chukyo Racecourse el día 12. Reichsadler (potro de 3 años, segundo favorito), montado por Christophe Lemaire, siguió el ritmo del pelotón antes de tomar el liderato en la recta y distanciarse para ganar por 1 y 3/4 cuerpos sobre [Horse] (caballo de 7 años, 16º favorito), que protagonizó una fuerte carga tardía desde el fondo. El tiempo ganador fue de 1:58.1.\n\nLady Value (yegua de 5 años, 12ª favorita) terminó a otro cuello de distancia en tercer lugar. Mientras tanto, el favorito de la carrera, [Horse], quedó fuera de los puestos de honor.",
-   "caballos": [
-    "Reichsadler",
-    "Lady Value"
-   ]
-  },
-  {
-   "id": "n4493",
-   "titular_en": "2 Miku Kobayashi set for first JRA G1 ride aboard Rose Salute in Hanshin Juvenile Fillies 309 views",
-   "fecha_texto": "2026-12-10 20:49",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4493",
-   "medio": "netkeiba",
-   "categoria": "jockeys",
-   "titular": "Miku Kobayashi se prepara para su primera monta de G1 en la JRA con Rose Salute en el Hanshin Juvenile Fillies",
-   "resumen": "La jocketta Miku Kobayashi debutará en un G1 de la JRA a bordo de Rose Salute en el Hanshin Juvenile Fillies -la prueba reina para potrancas de dos años-. La joven de 21 años afronta la cita mientras se acerca al récord de victorias anuales para una mujer en la Japan Racing Association.",
-   "texto": "Miku Kobayashi set for first JRA G1 ride aboard Rose Salute in Hanshin Juvenile Fillies\n\nThe opportunity came her way almost as if by fate after a jockey change caused by a rescheduled meeting. However, Kobayashi and Rose Salute have also earned their place on the big stage on merit. The filly won on debut before finishing second in the G3 Artemis Stakes -una de las preparatorias clave hacia la élite-. \n\nFor Kobayashi, the occasion brings a mixture of anticipation and nerves, along with the determination of a competitor who knows such opportunities must be seized. The 21-year-old is also within range of the JRA -la entidad que regula las carreras principales en Japón- record for most wins by a female jockey in a single season.\n\n\"Her debut came about after the meeting was postponed because of a typhoon, and she was a horse who came to me from the Yasutoshi Matsunaga stable.\"\n\n\"The Artemis Stakes was a race where her ability was really going to be tested. I thought she proved what she could do. The winner was very strong, but she still finished second. It was a memorable race because she showed me a completely new world.\"\n\n- Both races came on testing ground. Do you think she particularly enjoys those conditions?\n\n\"It's hard to say. We don't know what conditions will be like at Hanshin -el hipódromo de Hyogo donde se disputa la prueba-, but even if softer ground becomes a disadvantage for some of the other horses, it might actually work in her favor.\"\n\n\"On the other hand, she still hasn't raced on firm ground, so that remains something we don't know about her.\"\n\n«Desde la primera vez que la monté en un entrenamiento, fue increíblemente manejable. Se toma muy en serio el correr y siempre se emplea a fondo.\n\n»Desde su regreso en esta ocasión, ha seguido mejorando ante nuestros propios ojos. También ganó peso de cara a su última carrera y, a pesar de ser una potranca, creo que es mentalmente muy fuerte.\n\n»Me preocupaban ligeramente su zona posterior y el hecho de que su acción en las patas traseras a veces pudiera carecer de un poco de fuerza, pero el personal de la cuadra lo entendió muy bien y no mostró ninguno de esos problemas en su última carrera.\n\n»Esta será también la primera vez que viaje fuera para una carrera, pero el personal de la cuadra me ha dicho que no ve nada por lo que preocuparse».\n\n«Hay muchas incógnitas y, como también será mi primera vez allí, tengo ciertas reservas.\n\n»Este año pude ganar una carrera de grupo con Faust Rasen y también alcancé la cifra redonda de 100 victorias en mi carrera. Creo que ha sido un año con numerosos momentos destacados».\n\n«Sin duda. Creo que la perspectiva que tienes como jockey cambia según hayas ganado o no una carrera de grupo.\n\n»Tener la oportunidad de montar en un G1 por primera vez es una experiencia tremenda para mí, y estoy lleno de gratitud hacia Rose\n\n»Por supuesto que quiero ganar. Pienso que es importante aprovechar las ocasiones cuando se presentan oportunidades así».",
-   "caballos": [
-    "Rose Salute"
-   ]
-  },
-  {
-   "id": "n4492",
-   "titular_en": "3 G T Maika bids to make history for trainer Kyoko Maekawa 265 views",
-   "fecha_texto": "2026-12-10 20:49",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4492",
-   "medio": "netkeiba",
-   "categoria": "jra",
-   "titular": "G T Maika busca hacer historia para la entrenadora Kyoko Maekawa",
-   "resumen": "La imbatida G T Maika aspira a lograr el campeonato de potrancas de dos años en un Grupo 1 -la máxima categoría de la competición-. Una victoria convertiría a Kyoko Maekawa en la primera mujer entrenadora en la historia de la JRA -la Asociación Hípica de Japón- en ganar una carrera de este nivel.",
-   "texto": "La imbatida G T Maika intentará conseguir su tercera victoria en otros tantos intentos y hacerse con el campeonato de potrancas de 2 años. Para Kyoko Maekawa, entrenadora en su segundo año, la victoria tendría un significado aún mayor: se convertiría en la primera entrenadora en la historia de la JRA -la Asociación Hípica de Japón- en ganar una carrera de G1 -la máxima categoría de la competición-.\n\nMaekawa ya ha disfrutado de una temporada sobresaliente con sus ejemplares juveniles, liderando a todos los entrenadores con 13 victorias en carreras de potrillos de 2 años este año. Ahora, en su segunda temporada desde la apertura de su cuadra, tiene una oportunidad real de hacer historia.\n\nLa cuadra presenta a G T Maika en el G1 -la máxima categoría de la competición- tras su victoria en el Chukyo Nisai Stakes (G3), y existen razones fundadas para creer que un éxito histórico está a su alcance.\n\nEl enfoque de Maekawa se basa en una estrecha cooperación con las granjas de cría y una estricta filosofía de anteponer el caballo. Prefiere trasladar a los ejemplares al centro de entrenamiento con antelación para minimizar las interrupciones en su desarrollo, mientras su personal proporciona un cuidado meticuloso mientras adquieren forma física mediante el trabajo regular.\n\nEse ciclo directo ya ha arrojado resultados llamativos. Este grupo actual de potrillos de 2 años es la primera generación con la que Maekawa ha trabajado desde la fase de adquisición y desarrollo en adelante, y su cuadra se ha catapultado a lo más alto de la clasificación de juveniles.\n\nElla atribuye modestamente el mérito a la calidad de los caballos, pero la capacidad de la cuadra para extraer dicho talento se ha convertido claramente en una de sus fortalezas.\n\n«No quería que adoptara una postura pensando en el futuro», declaró Maekawa sobre la salida más reciente de G T Maika, que consideró un ejercicio ideal de aprendizaje en carrera.\n\nLa potranca se mantuvo en el pelotón intermedio antes de firmar un remate final brillante. Aunque puede tener un temperamento complicado, Kohei Matsuyama le permitió conservar energía hacia la parte trasera del grupo intermedio y fue aumentando el impulso de forma gradual con un par de avisos.\n\nUna vez superado el repecho de la recta de llegada, solo necesitó un latigazo con la mano izquierda antes de acelerar con claridad y ganar con margen de sobra.\n\nDesde entonces, G T Maika ha continuado progresando sin contratiempos. En su entrenamiento fuerte a una semana de la carrera, terminó por detrás de dos caballos que la precedían, pero Maekawa quedó plenamente satisfecha con el ejercicio.\n\n«Los caballos que marcaban el ritmo iban rápido», señaló. «El jinete hizo un buen trabajo asegurándose de que el ritmo no se cargara demasiado hacia el final, y además se la vio más tranquila mentalmente que antes de su última carrera».\n\nLa potranca ha seguido fortaleciéndose a través del proceso de preparación para cada salida.\n\n«Antes tenía un físico de aspecto muy inmaduro, pero ahora ha ganado volumen en su estructura y ha desarrollado un cuerpo mucho más consistente», declaró Maekawa.\n\nEl impulso que rodea a la cuadra es difícil de ignorar. Entrenador, jockey y personal trabajan bajo un mismo plan, con una cohesión que justifica plenamente la definición de un verdadero trabajo en equipo.\n\nSi G T Maika logra mantener su condición de invicta en el escenario más importante, Maekawa y su cuadra escribirán un nuevo capítulo en la historia de la JRA (Japan Racing Association).<br><br>Asimismo, Pulvinar atrae un fuerte apoyo; se trata de otra ganadora de grado invicta que cuenta con dos victorias en dos actuaciones y se perfila como una de las principales rivales.",
-   "caballos": [
-    "G T Maika"
-   ]
-  },
-  {
-   "id": "n4501",
-   "titular_en": "Giovanni shows plenty of spark in final trackwork ahead of G1 Hong Kong Cup 10 Dec 2026 20:38 International",
-   "fecha_texto": "2026-12-10 20:38",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4501",
-   "medio": "netkeiba",
-   "categoria": "internacional",
-   "titular": "Giovanni muestra mucha energía en su entrenamiento final previo al G1 Hong Kong Cup",
-   "resumen": "Giovanni completó un entrenamiento en solitario en el hipódromo de Sha Tin bajo la supervisión de su entrenador Haruki Sugiyama. El preparador se mostró satisfecho con las sensaciones a pesar de que la lluvia obligó a cambiar los planes iniciales de trabajar en la pista de arena.",
-   "texto": "Giovanni completó un entrenamiento en solitario en la pista de hierba de Sha Tin bajo las órdenes del entrenador Haruki Sugiyama el día 9, mostrando mucha energía al marcar 30,4 segundos en los últimos dos furlongs antes del G1 Hong Kong Cup.\n\nSugiyama admitió que la rasante meteorológica había alterado su plan original al señalar: \"Para ser sincero, teniendo en cuenta el temperamento del caballo, habría preferido trabajarlo en la pista de arena -el circuito auxiliar de fibra y tierra-, pero desafortunadamente llovió durante todo el día de hoy\". A pesar de ello, se mostró satisfecho con el desarrollo de la sesión sobre el césped. \"Incluso en esas circunstancias, pudimos mantenerlo lo más tranquilo posible durante el entrenamiento. También nos aseguramos de no exigirle demasiado en la recta, manteniendo el ritmo en torno a 15-15. Estaba lleno de energía y, en general, creo que fue un entrenamiento muy bueno\".",
-   "caballos": [
-    "Giovanni"
-   ]
-  },
-  {
-   "id": "n4500",
-   "titular_en": "Puro Magic completes smooth final trackwork ahead of G1 Hong Kong Sprint 10 Dec 2026 20:33 International",
-   "fecha_texto": "2026-12-10 20:33",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4500",
-   "medio": "netkeiba",
-   "categoria": "internacional",
-   "titular": "Puro Magic completa sin contratiempos su última sesión de entrenamiento previa al G1 Hong Kong Sprint",
-   "resumen": "Puro Magic ha completado su última sesión de entrenamiento en la hierba de cara al G1 Hong Kong Sprint. El cuidador Yasuda ha confirmado que la yegua se encuentra en buenas condiciones físicas y mentales tras el ejercicio.",
-   "texto": "Se soltó con un trabajo suave de trote y galope corto en la pista de hierba el día 9 antes de completar su último entrenamiento previo al G1 Hong Kong Sprint -una de las carreras internacionales de mayor prestigio en el hipódromo de Sha Tin-. Se desplazó con agilidad, marcando 57,6 segundos para cuatro furlongs, incluidos 26,1 segundos para los dos últimos furlongs.\n\nEl cuidador Yasuda, que estuvo a lomos durante el entrenamiento, se mostró satisfecho con la sesión. \"Ya le habíamos dado una cierta carga de trabajo en Japón, por lo que el entrenador me indicó que mantuviera su preparación final ligera. Pude seguir esas instrucciones y realizar exactamente el entrenamiento previsto\". Añadió que se mostró en buena condición, afirmando: \"Su respiración era correcta tras el entrenamiento y también está relajada mentalmente\".",
-   "caballos": [
-    "Puro Magic"
-   ]
   }
  ],
- "hay_archivo": 344,
+ "hay_archivo": 350,
  "carreras": [
   {
    "id": "a05b821064",
@@ -923,7 +923,7 @@
    "fecha": "2026-01-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0104nakayamakimpai.html",
    "anio": 2026,
-   "dias": -348,
+   "dias": -349,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -948,7 +948,7 @@
    "fecha": "2026-01-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0104kyotokimpai.html",
    "anio": 2026,
-   "dias": -348,
+   "dias": -349,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -973,7 +973,7 @@
    "fecha": "2026-01-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0111fairy.html",
    "anio": 2026,
-   "dias": -341,
+   "dias": -342,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -998,7 +998,7 @@
    "fecha": "2026-01-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0112shinzan-kinen.html",
    "anio": 2026,
-   "dias": -340,
+   "dias": -341,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1023,7 +1023,7 @@
    "fecha": "2026-01-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0118keisei.html",
    "anio": 2026,
-   "dias": -334,
+   "dias": -335,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1048,7 +1048,7 @@
    "fecha": "2026-01-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0118nikkei-shinshun.html",
    "anio": 2026,
-   "dias": -334,
+   "dias": -335,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -1073,7 +1073,7 @@
    "fecha": "2026-01-24",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0124kokura-himba.html",
    "anio": 2026,
-   "dias": -328,
+   "dias": -329,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1098,7 +1098,7 @@
    "fecha": "2026-01-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0125ajcc.html",
    "anio": 2026,
-   "dias": -327,
+   "dias": -328,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -1123,7 +1123,7 @@
    "fecha": "2026-01-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0125procyon.html",
    "anio": 2026,
-   "dias": -327,
+   "dias": -328,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -1148,7 +1148,7 @@
    "fecha": "2026-02-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0201negishi.html",
    "anio": 2026,
-   "dias": -320,
+   "dias": -321,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "arena",
@@ -1173,7 +1173,7 @@
    "fecha": "2026-02-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0201silkroad.html",
    "anio": 2026,
-   "dias": -320,
+   "dias": -321,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1198,7 +1198,7 @@
    "fecha": "2026-02-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0208kisaragi.html",
    "anio": 2026,
-   "dias": -313,
+   "dias": -314,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1223,7 +1223,7 @@
    "fecha": "2026-02-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0208tokyo-shimbun.html",
    "anio": 2026,
-   "dias": -313,
+   "dias": -314,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1248,7 +1248,7 @@
    "fecha": "2026-02-14",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0214queen.html",
    "anio": 2026,
-   "dias": -307,
+   "dias": -308,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1273,7 +1273,7 @@
    "fecha": "2026-02-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0215kyodonews.html",
    "anio": 2026,
-   "dias": -306,
+   "dias": -307,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1298,7 +1298,7 @@
    "fecha": "2026-02-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0215kyoto-kinen.html",
    "anio": 2026,
-   "dias": -306,
+   "dias": -307,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -1323,7 +1323,7 @@
    "fecha": "2026-02-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0221diamond.html",
    "anio": 2026,
-   "dias": -300,
+   "dias": -301,
    "estado": "pasada",
    "distancia": 3400,
    "superficie": "cesped",
@@ -1348,7 +1348,7 @@
    "fecha": "2026-02-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0221hankyu.html",
    "anio": 2026,
-   "dias": -300,
+   "dias": -301,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1373,7 +1373,7 @@
    "fecha": "2026-02-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0222february.html",
    "anio": 2026,
-   "dias": -299,
+   "dias": -300,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "arena",
@@ -1398,7 +1398,7 @@
    "fecha": "2026-02-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0222kokura-daishoten.html",
    "anio": 2026,
-   "dias": -299,
+   "dias": -300,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1423,7 +1423,7 @@
    "fecha": "2026-02-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0228ocean.html",
    "anio": 2026,
-   "dias": -293,
+   "dias": -294,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1448,7 +1448,7 @@
    "fecha": "2026-03-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0301nakayama-kinen.html",
    "anio": 2026,
-   "dias": -292,
+   "dias": -293,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1475,7 +1475,7 @@
    "fecha": "2026-03-01",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0301tulip.html",
    "anio": 2026,
-   "dias": -292,
+   "dias": -293,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1500,7 +1500,7 @@
    "fecha": "2026-03-07",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0307nakayama-himba.html",
    "anio": 2026,
-   "dias": -286,
+   "dias": -287,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1527,7 +1527,7 @@
    "fecha": "2026-03-07",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0307fillies.html",
    "anio": 2026,
-   "dias": -286,
+   "dias": -287,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1552,7 +1552,7 @@
    "fecha": "2026-03-08",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0308yayoi.html",
    "anio": 2026,
-   "dias": -285,
+   "dias": -286,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1577,7 +1577,7 @@
    "fecha": "2026-03-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0315spring.html",
    "anio": 2026,
-   "dias": -278,
+   "dias": -279,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1602,7 +1602,7 @@
    "fecha": "2026-03-15",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0315kinko.html",
    "anio": 2026,
-   "dias": -278,
+   "dias": -279,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1629,7 +1629,7 @@
    "fecha": "2026-03-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0321flower.html",
    "anio": 2026,
-   "dias": -272,
+   "dias": -273,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1656,7 +1656,7 @@
    "fecha": "2026-03-21",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0321falcon.html",
    "anio": 2026,
-   "dias": -272,
+   "dias": -273,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1683,7 +1683,7 @@
    "fecha": "2026-03-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0322hanshin-daishoten.html",
    "anio": 2026,
-   "dias": -271,
+   "dias": -272,
    "estado": "pasada",
    "distancia": 3000,
    "superficie": "cesped",
@@ -1710,7 +1710,7 @@
    "fecha": "2026-03-22",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0322aichi.html",
    "anio": 2026,
-   "dias": -271,
+   "dias": -272,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -1737,7 +1737,7 @@
    "fecha": "2026-03-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0328nikkei.html",
    "anio": 2026,
-   "dias": -265,
+   "dias": -266,
    "estado": "pasada",
    "distancia": 2500,
    "superficie": "cesped",
@@ -1764,7 +1764,7 @@
    "fecha": "2026-03-28",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0328mainichi.html",
    "anio": 2026,
-   "dias": -265,
+   "dias": -266,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -1791,7 +1791,7 @@
    "fecha": "2026-03-29",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0329march.html",
    "anio": 2026,
-   "dias": -264,
+   "dias": -265,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -1818,7 +1818,7 @@
    "fecha": "2026-03-29",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0329takamatsunomiya.html",
    "anio": 2026,
-   "dias": -264,
+   "dias": -265,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -1845,7 +1845,7 @@
    "fecha": "2026-04-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0404lord-derby.html",
    "anio": 2026,
-   "dias": -258,
+   "dias": -259,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1872,7 +1872,7 @@
    "fecha": "2026-04-04",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0404churchill.html",
    "anio": 2026,
-   "dias": -258,
+   "dias": -259,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1897,7 +1897,7 @@
    "fecha": "2026-04-05",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0405osaka.html",
    "anio": 2026,
-   "dias": -257,
+   "dias": -258,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -1924,7 +1924,7 @@
    "fecha": "2026-04-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0411newzealand.html",
    "anio": 2026,
-   "dias": -251,
+   "dias": -252,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1949,7 +1949,7 @@
    "fecha": "2026-04-11",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0411hanshin-himba.html",
    "anio": 2026,
-   "dias": -251,
+   "dias": -252,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -1976,7 +1976,7 @@
    "fecha": "2026-04-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0412oka.html",
    "anio": 2026,
-   "dias": -250,
+   "dias": -251,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2003,7 +2003,7 @@
    "fecha": "2026-04-18",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0418antares.html",
    "anio": 2026,
-   "dias": -244,
+   "dias": -245,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -2030,7 +2030,7 @@
    "fecha": "2026-04-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0419satsuki.html",
    "anio": 2026,
-   "dias": -243,
+   "dias": -244,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2057,7 +2057,7 @@
    "fecha": "2026-04-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0419fukushima-himba.html",
    "anio": 2026,
-   "dias": -243,
+   "dias": -244,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -2084,7 +2084,7 @@
    "fecha": "2026-04-25",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0425aoba.html",
    "anio": 2026,
-   "dias": -237,
+   "dias": -238,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2109,7 +2109,7 @@
    "fecha": "2026-04-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0426flora.html",
    "anio": 2026,
-   "dias": -236,
+   "dias": -237,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2134,7 +2134,7 @@
    "fecha": "2026-04-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0426yomiuri-milers.html",
    "anio": 2026,
-   "dias": -236,
+   "dias": -237,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2161,7 +2161,7 @@
    "fecha": "2026-05-02",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0502keio-hai.html",
    "anio": 2026,
-   "dias": -230,
+   "dias": -231,
    "estado": "pasada",
    "distancia": 1400,
    "superficie": "cesped",
@@ -2188,7 +2188,7 @@
    "fecha": "2026-05-02",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0502unicorn.html",
    "anio": 2026,
-   "dias": -230,
+   "dias": -231,
    "estado": "pasada",
    "distancia": 1900,
    "superficie": "arena",
@@ -2215,7 +2215,7 @@
    "fecha": "2026-05-03",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0503tenno-spring.html",
    "anio": 2026,
-   "dias": -229,
+   "dias": -230,
    "estado": "pasada",
    "distancia": 3200,
    "superficie": "cesped",
@@ -2242,7 +2242,7 @@
    "fecha": "2026-05-09",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0509epsom.html",
    "anio": 2026,
-   "dias": -223,
+   "dias": -224,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "cesped",
@@ -2269,7 +2269,7 @@
    "fecha": "2026-05-09",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0509kyoto-shimbun.html",
    "anio": 2026,
-   "dias": -223,
+   "dias": -224,
    "estado": "pasada",
    "distancia": 2200,
    "superficie": "cesped",
@@ -2296,7 +2296,7 @@
    "fecha": "2026-05-10",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0510nhk-mile.html",
    "anio": 2026,
-   "dias": -222,
+   "dias": -223,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2323,7 +2323,7 @@
    "fecha": "2026-05-16",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0516niigata-daishoten.html",
    "anio": 2026,
-   "dias": -216,
+   "dias": -217,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -2350,7 +2350,7 @@
    "fecha": "2026-05-17",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0517victoria.html",
    "anio": 2026,
-   "dias": -215,
+   "dias": -216,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -2377,7 +2377,7 @@
    "fecha": "2026-05-23",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0523heian.html",
    "anio": 2026,
-   "dias": -209,
+   "dias": -210,
    "estado": "pasada",
    "distancia": 1900,
    "superficie": "arena",
@@ -2438,7 +2438,7 @@
     }
    ],
    "fuente": "https://japanracing.jp/_news2026/260524.html",
-   "dias": -208
+   "dias": -209
   },
   {
    "id": "4349342559",
@@ -2448,7 +2448,7 @@
    "fecha": "2026-05-24",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0524oaks.html",
    "anio": 2026,
-   "dias": -208,
+   "dias": -209,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2475,7 +2475,7 @@
    "fecha": "2026-05-30",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0530aoi.html",
    "anio": 2026,
-   "dias": -202,
+   "dias": -203,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "cesped",
@@ -2502,7 +2502,7 @@
    "fecha": "2026-05-31",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0531derby.html",
    "anio": 2026,
-   "dias": -201,
+   "dias": -202,
    "estado": "pasada",
    "distancia": 2400,
    "superficie": "cesped",
@@ -2529,7 +2529,7 @@
    "fecha": "2026-05-31",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/0531meguro.html",
    "anio": 2026,
-   "dias": -201,
+   "dias": -202,
    "estado": "pasada",
    "distancia": 2500,
    "superficie": "cesped",
@@ -2570,7 +2570,7 @@
      ]
     ]
    },
-   "dias": -194,
+   "dias": -195,
    "estado": "pasada",
    "race_id": "202605030211",
    "hora_jst": "15:40"
@@ -2597,7 +2597,7 @@
      ]
     ]
    },
-   "dias": -188,
+   "dias": -189,
    "estado": "pasada",
    "race_id": "202602010111",
    "hora_jst": "15:45"
@@ -2659,7 +2659,7 @@
     }
    ],
    "fuente": "https://japanracing.jp/_news2026/pdf/260614.pdf",
-   "dias": -187
+   "dias": -188
   },
   {
    "id": "ca3501615c",
@@ -2683,7 +2683,7 @@
      ]
     ]
    },
-   "dias": -187,
+   "dias": -188,
    "estado": "pasada",
    "race_id": "202609030411",
    "hora_jst": "15:40"
@@ -2710,7 +2710,7 @@
      ]
     ]
    },
-   "dias": -180,
+   "dias": -181,
    "estado": "pasada",
    "race_id": "202605030611",
    "hora_jst": "15:45"
@@ -2737,7 +2737,7 @@
      ]
     ]
    },
-   "dias": -180,
+   "dias": -181,
    "estado": "pasada",
    "race_id": "202609030611",
    "hora_jst": "15:30"
@@ -2764,7 +2764,7 @@
      ]
     ]
    },
-   "dias": -173,
+   "dias": -174,
    "estado": "pasada",
    "race_id": "202603020211",
    "hora_jst": "15:45"
@@ -2791,7 +2791,7 @@
      ]
     ]
    },
-   "dias": -173,
+   "dias": -174,
    "estado": "pasada",
    "race_id": "202602010611",
    "hora_jst": "15:20"
@@ -2818,7 +2818,7 @@
      ]
     ]
    },
-   "dias": -166,
+   "dias": -167,
    "estado": "pasada",
    "race_id": "202610020411",
    "hora_jst": "15:45"
@@ -2845,7 +2845,7 @@
      ]
     ]
    },
-   "dias": -159,
+   "dias": -160,
    "estado": "pasada",
    "race_id": "202603020611",
    "hora_jst": "15:45"
@@ -2872,7 +2872,7 @@
      ]
     ]
    },
-   "dias": -152,
+   "dias": -153,
    "estado": "pasada",
    "race_id": "202610020811",
    "hora_jst": "15:45"
@@ -2899,7 +2899,7 @@
      ]
     ]
    },
-   "dias": -152,
+   "dias": -153,
    "estado": "pasada",
    "race_id": "202602011211",
    "hora_jst": "15:20"
@@ -2926,7 +2926,7 @@
      ]
     ]
    },
-   "dias": -145,
+   "dias": -146,
    "estado": "pasada",
    "race_id": "202604020207",
    "hora_jst": "15:45"
@@ -2953,7 +2953,7 @@
      ]
     ]
    },
-   "dias": -145,
+   "dias": -146,
    "estado": "pasada",
    "race_id": "202607020207",
    "hora_jst": "15:35"
@@ -2979,7 +2979,7 @@
      ]
     ]
    },
-   "dias": -138,
+   "dias": -139,
    "estado": "pasada",
    "race_id": "202604020407",
    "hora_jst": "15:45"
@@ -3006,7 +3006,7 @@
      ]
     ]
    },
-   "dias": -138,
+   "dias": -139,
    "estado": "pasada",
    "race_id": "202601010411",
    "hora_jst": "15:25"
@@ -3033,7 +3033,7 @@
      ]
     ]
    },
-   "dias": -132,
+   "dias": -133,
    "estado": "pasada",
    "race_id": "202601010511",
    "hora_jst": "15:25"
@@ -3060,7 +3060,7 @@
      ]
     ]
    },
-   "dias": -131,
+   "dias": -132,
    "estado": "pasada",
    "race_id": "202604020607",
    "hora_jst": "15:35"
@@ -3087,7 +3087,7 @@
      ]
     ]
    },
-   "dias": -131,
+   "dias": -132,
    "estado": "pasada",
    "race_id": "202607020607",
    "hora_jst": "15:45"
@@ -3114,7 +3114,7 @@
      ]
     ]
    },
-   "dias": -124,
+   "dias": -125,
    "estado": "pasada",
    "race_id": "202607020807",
    "hora_jst": "15:35"
@@ -3141,7 +3141,7 @@
      ]
     ]
    },
-   "dias": -124,
+   "dias": -125,
    "estado": "pasada",
    "race_id": "202601010811",
    "hora_jst": "15:45"
@@ -3168,7 +3168,7 @@
      ]
     ]
    },
-   "dias": -117,
+   "dias": -118,
    "estado": "pasada",
    "race_id": "202604030207",
    "hora_jst": "15:25"
@@ -3195,7 +3195,7 @@
      ]
     ]
    },
-   "dias": -117,
+   "dias": -118,
    "estado": "pasada",
    "race_id": "202601020211",
    "hora_jst": "15:45"
@@ -3222,7 +3222,7 @@
      ]
     ]
    },
-   "dias": -110,
+   "dias": -111,
    "estado": "pasada",
    "race_id": "202604030408",
    "hora_jst": "15:45"
@@ -3249,7 +3249,7 @@
      ]
     ]
    },
-   "dias": -110,
+   "dias": -111,
    "estado": "pasada",
    "race_id": "202607030407",
    "hora_jst": "15:35"
@@ -3276,7 +3276,7 @@
      ]
     ]
    },
-   "dias": -104,
+   "dias": -105,
    "estado": "pasada",
    "race_id": "202606040111",
    "hora_jst": "15:45",
@@ -3449,7 +3449,7 @@
      ]
     ]
    },
-   "dias": -104,
+   "dias": -105,
    "estado": "pasada",
    "race_id": "202601020511",
    "hora_jst": "15:20",
@@ -3559,7 +3559,7 @@
      ]
     ]
    },
-   "dias": -103,
+   "dias": -104,
    "estado": "pasada"
   },
   {
@@ -3584,7 +3584,7 @@
      ]
     ]
    },
-   "dias": -103,
+   "dias": -104,
    "estado": "pasada",
    "race_id": "202609040211",
    "hora_jst": "15:30",
@@ -3757,7 +3757,7 @@
      ]
     ]
    },
-   "dias": -97,
+   "dias": -98,
    "estado": "pasada",
    "race_id": "202609040311",
    "hora_jst": "15:45",
@@ -3930,7 +3930,7 @@
      ]
     ]
    },
-   "dias": -96,
+   "dias": -97,
    "estado": "pasada"
   },
   {
@@ -3955,7 +3955,7 @@
      ]
     ]
    },
-   "dias": -96,
+   "dias": -97,
    "estado": "pasada"
   },
   {
@@ -3980,7 +3980,7 @@
      ]
     ]
    },
-   "dias": -89,
+   "dias": -90,
    "estado": "pasada",
    "race_id": "202606040611",
    "hora_jst": "15:45",
@@ -4126,7 +4126,7 @@
      ]
     ]
    },
-   "dias": -88,
+   "dias": -89,
    "estado": "pasada"
   },
   {
@@ -4151,7 +4151,7 @@
      ]
     ]
    },
-   "dias": -83,
+   "dias": -84,
    "estado": "pasada",
    "race_id": "202609040811",
    "hora_jst": "15:45",
@@ -4357,7 +4357,7 @@
    "participantes": [],
    "llegada": [],
    "fuente": "https://en.netkeiba.com/library/detail.html?no=233",
-   "dias": -82
+   "dias": -83
   },
   {
    "id": "2c37c4d487",
@@ -4381,7 +4381,7 @@
      ]
     ]
    },
-   "dias": -82,
+   "dias": -83,
    "estado": "pasada",
    "race_id": "202606040911",
    "hora_jst": "15:40",
@@ -4554,7 +4554,7 @@
      ]
     ]
    },
-   "dias": -75,
+   "dias": -76,
    "estado": "pasada",
    "race_id": "202605040211",
    "hora_jst": "15:45",
@@ -4736,7 +4736,7 @@
      ]
     ]
    },
-   "dias": -75,
+   "dias": -76,
    "estado": "pasada",
    "race_id": "202608040211",
    "hora_jst": "15:30",
@@ -4927,7 +4927,7 @@
      ]
     ]
    },
-   "dias": -69,
+   "dias": -70,
    "estado": "pasada",
    "race_id": "202605040311",
    "hora_jst": "15:45",
@@ -5055,7 +5055,7 @@
      ]
     ]
    },
-   "dias": -68,
+   "dias": -69,
    "estado": "pasada",
    "race_id": "202605040411",
    "hora_jst": "15:45",
@@ -5228,7 +5228,7 @@
      ]
     ]
    },
-   "dias": -67,
+   "dias": -68,
    "estado": "pasada",
    "race_id": "202608040511",
    "hora_jst": "15:45",
@@ -5419,7 +5419,7 @@
      ]
     ]
    },
-   "dias": -62,
+   "dias": -63,
    "estado": "pasada",
    "race_id": "202605040611",
    "hora_jst": "15:45",
@@ -5567,7 +5567,7 @@
    "ficha": {
     "que_es": "Tercera y última pata de la triple corona femenina japonesa."
    },
-   "dias": -61
+   "dias": -62
   },
   {
    "id": "0133728f9c",
@@ -5591,7 +5591,7 @@
      ]
     ]
    },
-   "dias": -61,
+   "dias": -62,
    "estado": "pasada",
    "race_id": "202608040711",
    "hora_jst": "15:40",
@@ -5773,7 +5773,7 @@
      ]
     ]
    },
-   "dias": -55,
+   "dias": -56,
    "estado": "pasada",
    "race_id": "202605040811",
    "hora_jst": "15:45",
@@ -5919,7 +5919,7 @@
      ]
     ]
    },
-   "dias": -54,
+   "dias": -55,
    "estado": "pasada",
    "race_id": "202608040911",
    "participantes": [
@@ -6109,7 +6109,7 @@
      ]
     ]
    },
-   "dias": -48,
+   "dias": -49,
    "estado": "pasada",
    "race_id": "202608041011",
    "hora_jst": "15:45",
@@ -6237,7 +6237,7 @@
      ]
     ]
    },
-   "dias": -47,
+   "dias": -48,
    "estado": "pasada",
    "race_id": "202605041111",
    "hora_jst": "15:40",
@@ -6419,7 +6419,7 @@
      ]
     ]
    },
-   "dias": -41,
+   "dias": -42,
    "estado": "pasada",
    "race_id": "202605050111",
    "hora_jst": "15:35",
@@ -6538,7 +6538,7 @@
      ]
     ]
    },
-   "dias": -40,
+   "dias": -41,
    "estado": "pasada",
    "race_id": "202605050211",
    "hora_jst": "15:30",
@@ -6729,7 +6729,7 @@
      ]
     ]
    },
-   "dias": -40,
+   "dias": -41,
    "estado": "pasada",
    "race_id": "202608050211",
    "hora_jst": "15:45",
@@ -6902,7 +6902,7 @@
      ]
     ]
    },
-   "dias": -34,
+   "dias": -35,
    "estado": "pasada",
    "race_id": "202605050311",
    "hora_jst": "15:30",
@@ -7075,7 +7075,7 @@
      ]
     ]
    },
-   "dias": -34,
+   "dias": -35,
    "estado": "pasada",
    "race_id": "202608050311",
    "hora_jst": "15:45",
@@ -7221,7 +7221,7 @@
      ]
     ]
    },
-   "dias": -33,
+   "dias": -34,
    "estado": "pasada"
   },
   {
@@ -7246,7 +7246,7 @@
      ]
     ]
    },
-   "dias": -27,
+   "dias": -28,
    "estado": "pasada",
    "race_id": "202603030511",
    "hora_jst": "15:20",
@@ -7419,7 +7419,7 @@
      ]
     ]
    },
-   "dias": -26,
+   "dias": -27,
    "estado": "pasada",
    "race_id": "202608050611",
    "hora_jst": "15:40",
@@ -7610,7 +7610,7 @@
      ]
     ]
    },
-   "dias": -25,
+   "dias": -26,
    "estado": "pasada",
    "race_id": "202605050611",
    "hora_jst": "15:30",
@@ -7747,7 +7747,7 @@
      ]
     ]
    },
-   "dias": -20,
+   "dias": -21,
    "estado": "pasada",
    "race_id": "202608050711",
    "hora_jst": "15:40",
@@ -7865,7 +7865,7 @@
    "ficha": {
     "que_es": "Invitación internacional. La carrera con la que Japón se mide al resto del mundo en casa."
    },
-   "dias": -19
+   "dias": -20
   },
   {
    "id": "1c928af2dc",
@@ -7889,7 +7889,7 @@
      ]
     ]
    },
-   "dias": -19,
+   "dias": -20,
    "estado": "pasada"
   },
   {
@@ -7914,7 +7914,7 @@
      ]
     ]
    },
-   "dias": -19,
+   "dias": -20,
    "estado": "pasada",
    "race_id": "202608050812",
    "hora_jst": "16:15",
@@ -8105,7 +8105,7 @@
      ]
     ]
    },
-   "dias": -13,
+   "dias": -14,
    "estado": "pasada",
    "race_id": "202606050111",
    "hora_jst": "15:45",
@@ -8269,7 +8269,7 @@
      ]
     ]
    },
-   "dias": -13,
+   "dias": -14,
    "estado": "pasada",
    "race_id": "202609050111",
    "hora_jst": "15:30",
@@ -8446,7 +8446,7 @@
    "fecha": "2026-12-06",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1206champions.html",
    "anio": 2026,
-   "dias": -12,
+   "dias": -13,
    "estado": "pasada",
    "distancia": 1800,
    "superficie": "arena",
@@ -8619,7 +8619,7 @@
    "fecha": "2026-12-12",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1212chunichi.html",
    "anio": 2026,
-   "dias": -6,
+   "dias": -7,
    "estado": "pasada",
    "distancia": 2000,
    "superficie": "cesped",
@@ -8810,7 +8810,7 @@
    "fecha": "2026-12-13",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213capella.html",
    "anio": 2026,
-   "dias": -5,
+   "dias": -6,
    "estado": "pasada",
    "distancia": 1200,
    "superficie": "arena",
@@ -8983,7 +8983,7 @@
    "fecha": "2026-12-13",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1213juvenile.html",
    "anio": 2026,
-   "dias": -5,
+   "dias": -6,
    "estado": "pasada",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9174,7 +9174,7 @@
    "fecha": "2026-12-19",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1219turquoise.html",
    "anio": 2026,
-   "dias": 1,
+   "dias": 0,
    "estado": "cuadro_cerrado",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9347,7 +9347,7 @@
    "fecha": "2026-12-20",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1220futurity.html",
    "anio": 2026,
-   "dias": 2,
+   "dias": 1,
    "estado": "cuadro_cerrado",
    "distancia": 1600,
    "superficie": "cesped",
@@ -9413,7 +9413,7 @@
     },
     {
      "caballo": "London Guards",
-     "jockey": "A.Saito",
+     "jockey": "Y.Kawada",
      "entrenador": "K.MaekawaRitto",
      "peso": "56.0",
      "sexo_edad": "2C",
@@ -9538,7 +9538,7 @@
    "fecha": "2026-12-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1226hopeful.html",
    "anio": 2026,
-   "dias": 8,
+   "dias": 7,
    "estado": "cuadro_cerrado",
    "distancia": 2000,
    "superficie": "cesped",
@@ -9747,7 +9747,7 @@
    "fecha": "2026-12-26",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1226hanshin.html",
    "anio": 2026,
-   "dias": 8,
+   "dias": 7,
    "estado": "lejana",
    "distancia": 1400,
    "superficie": "cesped",
@@ -9779,7 +9779,7 @@
    "ficha": {
     "que_es": "El otro Grand Prix: cuadro votado por los aficionados y cierre del año. La carrera más vista del calendario japonés."
    },
-   "dias": 9
+   "dias": 8
   },
   {
    "id": "3dac49e093",
@@ -9789,7 +9789,7 @@
    "fecha": "2026-12-27",
    "url": "https://japanracing.jp/en/racing/schedule/graded/list/2026/1227arima.html",
    "anio": 2026,
-   "dias": 9,
+   "dias": 8,
    "estado": "cuadro_cerrado",
    "distancia": 2500,
    "superficie": "cesped",
@@ -10117,7 +10117,7 @@
    "forma": [
     2
    ],
-   "menciones": 4,
+   "menciones": 5,
    "jockey": "C.Demuro",
    "perfil": "4H",
    "proxima": "3dac49e093",
@@ -10130,7 +10130,7 @@
    "nombre": "Forever Young",
    "historial": [],
    "forma": [],
-   "menciones": 20,
+   "menciones": 21,
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -10253,25 +10253,25 @@
    "seguido": false
   },
   {
-   "nombre": "Puro Magic",
+   "nombre": "Masquerade Ball",
    "historial": [],
    "forma": [],
-   "menciones": 7,
-   "jockey": "M.Iwata",
-   "perfil": "5M",
+   "menciones": 8,
+   "jockey": "C.Lemaire",
+   "perfil": "4H",
+   "proxima": "3dac49e093",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
    "seguido": false
   },
   {
-   "nombre": "Masquerade Ball",
+   "nombre": "Puro Magic",
    "historial": [],
    "forma": [],
    "menciones": 7,
-   "jockey": "C.Lemaire",
-   "perfil": "4H",
-   "proxima": "3dac49e093",
+   "jockey": "M.Iwata",
+   "perfil": "5M",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -10285,6 +10285,18 @@
    "jockey": "K.Matsuyama",
    "perfil": "2C",
    "proxima": "fad78c74b5",
+   "victorias": 0,
+   "podios": 0,
+   "g1": 0,
+   "seguido": false
+  },
+  {
+   "nombre": "W Heart Bond",
+   "historial": [],
+   "forma": [],
+   "menciones": 7,
+   "jockey": "R.Sakai",
+   "perfil": "5M",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -10334,18 +10346,6 @@
    "jockey": "C.Lemaire",
    "perfil": "2C",
    "proxima": "fad78c74b5",
-   "victorias": 0,
-   "podios": 0,
-   "g1": 0,
-   "seguido": false
-  },
-  {
-   "nombre": "W Heart Bond",
-   "historial": [],
-   "forma": [],
-   "menciones": 6,
-   "jockey": "R.Sakai",
-   "perfil": "5M",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -10685,6 +10685,19 @@
    "menciones": 3,
    "jockey": "S.Hamanaka",
    "perfil": "8H",
+   "victorias": 0,
+   "podios": 0,
+   "g1": 0,
+   "seguido": false
+  },
+  {
+   "nombre": "Satono Hakumai",
+   "historial": [],
+   "forma": [],
+   "menciones": 3,
+   "jockey": "K.Tosaki",
+   "perfil": "2C",
+   "proxima": "fad78c74b5",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -11114,19 +11127,6 @@
    "menciones": 2,
    "jockey": "Y.Kawada",
    "perfil": "4H",
-   "victorias": 0,
-   "podios": 0,
-   "g1": 0,
-   "seguido": false
-  },
-  {
-   "nombre": "Satono Hakumai",
-   "historial": [],
-   "forma": [],
-   "menciones": 2,
-   "jockey": "K.Tosaki",
-   "perfil": "2C",
-   "proxima": "fad78c74b5",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -11825,6 +11825,19 @@
    "menciones": 1,
    "jockey": "O.Tayama",
    "perfil": "5H",
+   "victorias": 0,
+   "podios": 0,
+   "g1": 0,
+   "seguido": false
+  },
+  {
+   "nombre": "Filius",
+   "historial": [],
+   "forma": [],
+   "menciones": 1,
+   "jockey": "M.Demuro",
+   "perfil": "4H",
+   "horse_id": "2022105175",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -12793,6 +12806,9 @@
    "jockey": "M.Demuro",
    "perfil": "6H",
    "horse_id": "2020100896",
+   "padre": "Big Arthur Dam Anna Perenna D",
+   "entrenador": "Haruki Sugiyama Ritto Breeder",
+   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -12805,22 +12821,6 @@
    "menciones": 0,
    "jockey": "K.Ikezoe",
    "perfil": "3C",
-   "victorias": 0,
-   "podios": 0,
-   "g1": 0,
-   "seguido": false
-  },
-  {
-   "nombre": "Filius",
-   "historial": [],
-   "forma": [],
-   "menciones": 0,
-   "jockey": "M.Demuro",
-   "perfil": "4H",
-   "horse_id": "2022105175",
-   "padre": "Kitasan Black Dam Reve de la",
-   "entrenador": "Takahisa Tezuka Miho Breeder",
-   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -14936,6 +14936,9 @@
    "jockey": "Y.Kawada",
    "perfil": "2F",
    "horse_id": "2024100638",
+   "padre": "Kitasan Black Dam Eolie Damsi",
+   "entrenador": "Takashi Saito Ritto Breeder D",
+   "sexo": "macho",
    "victorias": 0,
    "podios": 0,
    "g1": 0,
@@ -18040,6 +18043,11 @@
      "fecha": "2026-12-06"
     },
     {
+     "carrera": "fad78c74b5",
+     "caballo": "London Guards",
+     "fecha": "2026-12-20"
+    },
+    {
      "carrera": "3dac49e093",
      "caballo": "Basse Terre",
      "fecha": "2026-12-27"
@@ -19235,8 +19243,7 @@
     "Demian",
     "Barnabas",
     "Big Caesar",
-    "Wonderful World",
-    "London Guards"
+    "Wonderful World"
    ],
    "historial": [],
    "proximas": [
@@ -19284,11 +19291,6 @@
      "carrera": "2aac9f86c7",
      "caballo": "Wonderful World",
      "fecha": "2026-12-13"
-    },
-    {
-     "carrera": "fad78c74b5",
-     "caballo": "London Guards",
-     "fecha": "2026-12-20"
     }
    ],
    "pct": 0,
