@@ -1,6 +1,20 @@
 {
  "noticias": [
   {
+   "id": "n4523",
+   "titular_en": "Netkeiba's original AI highlights three top contenders for G1 Asahi Hai Futurity Stakes 22 hrs",
+   "fecha_texto": "2026-12-16 13:38",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4523",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "La IA propia de Netkeiba destaca a tres principales aspirantes para el G1 Asahi Hai Futurity Stakes",
+   "resumen": "La inteligencia artificial de Netkeiba analiza a los favoritos para el G1 Asahi Hai Futurity Stakes. El artículo repasa la trayectoria reciente de Ippei, uno de los nombres destacados de la generación.",
+   "texto": "",
+   "caballos": [
+    "Ippei"
+   ]
+  },
+  {
    "id": "n4524",
    "titular_en": "Beau Decor targets unbeaten G1 Asahi Hai Futurity Stakes victory with support of trainer's 'Classmates Trio' 3 hrs",
    "fecha_texto": "2026-12-16 12:56",
@@ -175,6 +189,21 @@
    ]
   },
   {
+   "id": "n4509",
+   "titular_en": "\"An unstoppable performance,\" Ka Ying Rising makes history with third consecutive G1 Hong Kong Sprint victory 13 Dec 2026 20:29 International",
+   "fecha_texto": "2026-12-13 20:29",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4509",
+   "medio": "netkeiba",
+   "categoria": "internacional",
+   "titular": "Una actuación imparable: Ka Ying Rising hace historia con su tercera victoria consecutiva en el G1 Hong Kong Sprint",
+   "resumen": "Ka Ying Rising se impuso en el G1 Hong Kong Sprint disputado en el hipódromo de Sha Tin bajo la monta de Zac Purton. Con este triunfo, el ejemplar se convierte en el primer caballo de la historia en ganar esta prueba de máxima categoría tres veces seguidas.",
+   "texto": "\"Una actuación imparable\", Ka Ying Rising hace historia con su tercera victoria consecutiva en el G1 Hong Kong Sprint\n\nEl G1 Hong Kong Sprint se disputó en el Sha Tin Racecourse de Hong Kong el día 13, con la victoria del favorito Ka Ying Rising (castrado, 6 años, Hong Kong), montado por Zac Purton. Situado en segunda posición en los primeros compases, tomó el comando en la recta final y se despegó del lote para lograr un triunfo contundente. El tiempo ganador fue de 1:08.53.\n\n(Castrado, 7 años, Hong Kong), el cuarto favorito, terminó segundo, mientras que Crimson Flash (castrado, 5 años, Hong Kong), el sexto favorito, ocupó el tercer lugar.\n\n(Caballo, 5 años, octavo favorito) mantuvo una llegada muy ajustada con Crimson Flash para finalizar cuarto.\n\nKa Ying Rising es un hijo de Shamexpress en Missy Moo, una hija de Per Incanto. Su racha de 21 victorias consecutivas llegó a su fin al terminar segundo en The Everest dos carreras atrás. Aunque también sufrió un contratiempo durante la preparación para esta prueba, firmó una actuación dominante que no mostró indicios de secuelas, convirtiéndose en el primer caballo de la historia en ganar el Hong Kong Sprint de forma consecutiva en tres ocasiones.",
+   "caballos": [
+    "Ka Ying Rising",
+    "Crimson Flash"
+   ]
+  },
+  {
    "id": "n4494",
    "titular_en": "3 Expected odds for the G1 Hanshin Juvenile Fillies 241 views",
    "fecha_texto": "2026-12-13 19:53",
@@ -220,21 +249,6 @@
     "Ecoro Reve",
     "Margot Gain",
     "Dragon Welds"
-   ]
-  },
-  {
-   "id": "n4509",
-   "titular_en": "\"An unstoppable performance,\" Ka Ying Rising makes history with third consecutive G1 Hong Kong Sprint victory 8 hrs",
-   "fecha_texto": "2026-12-13 11:53",
-   "url": "https://en.netkeiba.com/news/news_detail.html?id=4509",
-   "medio": "netkeiba",
-   "categoria": "internacional",
-   "titular": "«Una actuación imparable», Ka Ying Rising hace historia con su tercera victoria consecutiva en el G1 Hong Kong Sprint",
-   "resumen": "El favorito Ka Ying Rising se impuso en el G1 Hong Kong Sprint disputado en el hipódromo de Sha Tin bajo la monta de Zac Purton. Con este triunfo, el ejemplar se convierte en el primer caballo de la historia en ganar esta prueba en tres ocasiones consecutivas.",
-   "texto": "«Una actuación imparable», Ka Ying Rising hace historia con su tercera victoria consecutiva en el G1 Hong Kong Sprint\n\nEl G1 Hong Kong Sprint —la máxima categoría de la escala internacional— se disputó en el Sha Tin Racecourse de Hong Kong el día 13, con la victoria del favorito Ka Ying Rising (castrado, 6 años, Hong Kong), montado por Zac Purton. Tras situarse segundo en los primeros compases, tomó el liderato en la recta de llegada y se distanció con claridad del resto de participantes para lograr un triunfo rotundo. El tiempo ganador fue de 1:08.53.\n\n(Castrado, 7 años, Hong Kong), cuarto favorito, terminó en segunda posición, mientras que Crimson Flash (castrado, 5 años, Hong Kong), sexto en las apuestas, fue tercero.\n\n(Caballo, 5 años, octavo favorito) disputó un final ajustado con Crimson Flash para concluir cuarto.\n\nKa Ying Rising es un hijo de Shamexpress y Missy Moo, a su vez hija de Per Incanto. Su racha de 21 victorias consecutivas llegó a su fin al terminar segundo en The Everest hace dos salidas. Aunque también sufrió un contratiempo durante la preparación para esta carrera, firmó una actuación dominante que no mostró indicios de secuelas y se convirtió en el primer caballo de la historia en ganar el Hong Kong Sprint de forma consecutiva en tres ocasiones.",
-   "caballos": [
-    "Ka Ying Rising",
-    "Crimson Flash"
    ]
   },
   {
