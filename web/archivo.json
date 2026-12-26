@@ -1,6 +1,18 @@
 {
  "noticias": [
   {
+   "id": "n4536",
+   "titular_en": "Rachel King returns to Australia after shoulder injury worsens 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4536",
+   "medio": "netkeiba",
+   "categoria": "jockeys",
+   "titular": "Rachel King regresa a Australia tras empeorar su lesión en el hombro",
+   "resumen": "La jockey Rachel King ha acortado su estancia en Japón y regresará a Australia debido a una lesión en el hombro izquierdo. Tras someterse a pruebas médicas, se le ha diagnosticado un quiste con inflamación en la articulación.",
+   "texto": "La jockey Rachel King regresará a Australia de forma temporal, alterando sus planes iniciales, debido a que los dolores en su hombro izquierdo —que notó por primera vez tras competir en el Hanshin Racecourse— se han agravado notablemente. Una resonancia magnética realizada en un hospital local reveló la presencia de un quiste en la articulación junto con inflamación.\n\nKing deberá someterse a una nueva revisión médica el 22 de diciembre, por lo que no podrá competir los días 19 y 20 de diciembre. Su licencia temporal de corta duración para montar en Japón —que le otorga la JRA [Japan Racing Association] para competir legalmente en el circuito nipón— tenía vigencia inicial del 12 al 22 de diciembre.",
+   "caballos": []
+  },
+  {
    "id": "n4533",
    "titular_en": "Lovcen with Kohei Matsuyama sharpens up for G1 Arima Kinen as he seeks redemption after G1 Kikuka Sho setback 17 Dec 2026 22:05",
    "fecha_texto": "2026-12-17 22:05",
