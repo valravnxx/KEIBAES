@@ -2,15 +2,60 @@
  "noticias": [
   {
    "id": "n4536",
-   "titular_en": "Rachel King returns to Australia after shoulder injury worsens 23 hrs",
-   "fecha_texto": "2026-12-18 11:43",
+   "titular_en": "Rachel King returns to Australia after shoulder injury worsens 18 Dec 2026 20:21 Jockey",
+   "fecha_texto": "2026-12-18 20:21",
    "url": "https://en.netkeiba.com/news/news_detail.html?id=4536",
    "medio": "netkeiba",
    "categoria": "jockeys",
    "titular": "Rachel King regresa a Australia tras empeorar su lesión en el hombro",
-   "resumen": "La jockey Rachel King ha acortado su estancia en Japón y regresará a Australia debido a una lesión en el hombro izquierdo. Tras someterse a pruebas médicas, se le ha diagnosticado un quiste con inflamación en la articulación.",
-   "texto": "La jockey Rachel King regresará a Australia de forma temporal, alterando sus planes iniciales, debido a que los dolores en su hombro izquierdo —que notó por primera vez tras competir en el Hanshin Racecourse— se han agravado notablemente. Una resonancia magnética realizada en un hospital local reveló la presencia de un quiste en la articulación junto con inflamación.\n\nKing deberá someterse a una nueva revisión médica el 22 de diciembre, por lo que no podrá competir los días 19 y 20 de diciembre. Su licencia temporal de corta duración para montar en Japón —que le otorga la JRA [Japan Racing Association] para competir legalmente en el circuito nipón— tenía vigencia inicial del 12 al 22 de diciembre.",
+   "resumen": "La jinete Rachel King ha adelantado su regreso a Australia debido a una lesión en el hombro izquierdo surgida tras competir en Hanshin Racecourse. Los exámenes médicos han revelado un quiste articular e inflamación, lo que le impide cumplir con sus últimas montas en Japón.",
+   "texto": "La jinete Rachel King ha decidido regresar a Australia antes de lo previsto tras agravarse los problemas en su hombro izquierdo. Su plan inicial era permanecer en Japón de manera temporal según lo previsto, pero el dolor en el hombro izquierdo, que notó por primera vez tras competir en Hanshin Racecourse el 13 de diciembre, fue en aumento.\n\nUna resonancia magnética realizada en un hospital local reveló la presencia de un quiste en la articulación acompañado de inflamación. Debido a esto, deberá someterse a una nueva revisión médica el 22 de diciembre, por lo que no podrá competir los días 19 y 20 de diciembre. Su licencia de corta duración en Japón -un permiso temporal concedido por la JRA para jinetes extranjeros- era válida originalmente del 12 al 22 de diciembre.",
    "caballos": []
+  },
+  {
+   "id": "n4539",
+   "titular_en": "Masquerade Ball shows strong finishing speed in key trackwork ahead of G1 Arima Kinen debut 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4539",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Masquerade Ball muestra una fuerte velocidad final en un entrenamiento clave antes de su debut en el G1 Arima Kinen",
+   "resumen": "Masquerade Ball completó un ensayo en el Miho Training Center de cara a su debut en el G1 Arima Kinen -la prueba de G1 de fin de año elegida por votación popular-. El preparador Takahisa Tezuka señaló que aún debe resolver el problema de su tendencia a cambiar de mano en las curvas a derechas.",
+   "texto": "Masquerade Ball muestra una fuerte velocidad final en un entrenamiento clave antes de su debut en el G1 Arima Kinen -la prueba de G1 de fin de año elegida por votación popular-.\n\nTrabajó en un grupo de tres caballos en la pista de viruta de madera del Miho Training Center el 17 de diciembre. Con Filius estableciendo el ritmo, se acomodó cómodamente en segunda posición durante las primeras etapas de la sesión. En la recta, se situó junto a Filius por el interior y remató con fuerza en un entrenamiento centrado en su velocidad final. Cronometró seis furlongs en 82,6 segundos, con tiempos parciales de 37,0 y 11,7, finalizando a la par de Filius y 1 y 1/2 cuerpos por delante de Ravel.\n\nSus resultados han disminuido considerablemente en comparación con el año pasado, y en esta ocasión se enfrenta al desafío adicional de correr en una pista a derechas, lo cual ha sido motivo de preocupación. El entrenador Takahisa Tezuka explicó: \"Ha pasado un tiempo desde la última vez que trabajó en una pista a derechas. Tiende a cambiar a la mano izquierda en los giros si no lleva anteojeras. Estoy considerando ponérselas la semana que viene, pero todavía no he tomado una decisión\". El asunto sigue sin resolverse.\n\nSin embargo, Tezuka se mostró animado por el estado actual del caballo y declaró: «Esto ha sido más que suficiente para un entrenamiento a una semana de la carrera. Para él, el tipo de movimiento que ha mostrado hoy es lo que consideramos un entrenamiento adecuado. Las condiciones no están necesariamente a su favor, pero está en buena forma, así que queremos correr con él. Además, se ha vuelto más fuerte físicamente». Si logra superar los problemas pendientes en su último entrenamiento, Masquerade Ball podría estar en disposición de brindar el regreso que sus aficionados llevan tiempo esperando.",
+   "caballos": [
+    "Masquerade Ball",
+    "Filius",
+    "Ravel"
+   ]
+  },
+  {
+   "id": "n4538",
+   "titular_en": "Croix du Nord with Christian Demuro shows signs of improvement in strong trackwork ahead of G1 Arima Kinen 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4538",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Croix du Nord muestra mejoría con Cristian Demuro en un fuerte entrenamiento de cara al G1 Arima Kinen",
+   "resumen": "Croix du Nord completó un sólido entrenamiento en el Ritto Training Center de cara al G1 Arima Kinen -la prueba de gran premio de fin de año decidida por votación popular-. El jinete Cristian Demuro y el entrenador mostraron su satisfacción con la evidente evolución física y mental del caballo.",
+   "texto": "",
+   "caballos": [
+    "Croix du Nord",
+    "Sound"
+   ]
+  },
+  {
+   "id": "n4537",
+   "titular_en": "G1 Champions Cup winner W Heart Bond retires from racing career and joins broodmare band 23 hrs",
+   "fecha_texto": "2026-12-18 11:43",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4537",
+   "medio": "netkeiba",
+   "categoria": "cria",
+   "titular": "W Heart Bond, ganadora del G1 Champions Cup, se retira de la competición y pasa a la cría",
+   "resumen": "W Heart Bond, ganadora del G1 Champions Cup (prueba reina de la JRA sobre arena), ha sido retirada de la competición tras detectarse fatiga en sus extremidades. La yegua concluye su campaña con siete victorias en once salidas y comenzará su faceta como madre reproductora.",
+   "texto": "W Heart Bond, ganadora del G1 Champions Cup -la prueba reina de la JRA sobre arena-, ha sido retirada de la competición y comenzará su carrera como yegua de cría. Su grupo de propietarios, Silk Horse Club, anunció la decisión en su sitio web oficial el 17 de diciembre.\n\nTras su última participación, los reconocimientos médicos no revelaron fracturas ni otras lesiones graves, pero se constató que sufría fatiga en las extremidades. Dado que le resultaría difícil regresar a la competición antes de la fecha límite de retirada fijada para finales de marzo -momento en el que las yeguas de su edad deben abandonar las pistas según el reglamento de la JRA-, se tomó la decisión de retirarla. Su última aparición se produjo en el G1 Champions Cup, donde finalizó en decimotercera posición. Se retira con un historial de siete victorias en once carreras, incluidas dos victorias en pruebas de Grado.",
+   "caballos": [
+    "W Heart Bond"
+   ]
   },
   {
    "id": "n4533",
