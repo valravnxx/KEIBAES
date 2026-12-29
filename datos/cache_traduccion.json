@@ -6185,5 +6185,27 @@
    "W Heart Bond"
   ],
   "categoria": "cria"
+ },
+ "33f0f91d4e6f73be": {
+  "titular": "La JRA concluye la temporada de 2026 mientras el G3 Nakayama Kinen y el G3 Kyoto Kimpai encabezan las primeras carreras de grupo de 2027",
+  "resumen": "El calendario de carreras de la JRA para 2026 finalizó el 27 de diciembre, y la actividad se reanudará el 4 y 5 de enero de 2027. Los hipódromos de Nakayama y Kyoto acogerán las dos primeras carreras con escala de grupo —la máxima categoría de la competición— de la nueva temporada.",
+  "texto": "JRA wraps Up 2026 season as G3 Nakayama Kinen and G3 Kyoto Kimpai headline first graded stakes of 2027\n\nThe 2026 JRA racing calendar came to a close on December 27. The first JRA meetings of 2027 will take place on January 4 and 5, with racing held at Nakayama and Kyoto Racecourses. Two graded stakes races —competiciones de máxima categoría en el sistema japonés— are scheduled over the two days.\n\n(Horse, 6yo), who put in several strong performances in the 2026 G1 campaign, Kalamatianos (Horse, 5yo), the 2026 winner, and\n\n, Access (Colt, 4yo), who has earned promotion to Open Class following three consecutive victories, and Deal Maker (Colt, 4yo), winner of the Cassiopeia Stakes.",
+  "caballos": [
+   "Kalamatianos",
+   "Access",
+   "Deal Maker"
+  ],
+  "categoria": "jra"
+ },
+ "eea84297da4ef338": {
+  "titular": "Diamond Knot se impone a Ecoro Walz en el Hanshin Cup (G2) y logra su cuarta victoria en carreras de grupo sobre 1.400 metros",
+  "resumen": "Diamond Knot, favorito de tres años montado por Yuga Kawada, derrotó por un cabeza a Ecoro Walz en el Hanshin Racecourse. Esta supone la cuarta victoria en pruebas de grupo -carreras del máximo nivel en el circuito japonés- sobre la distancia de 1.400 metros para el potro.",
+  "texto": "El Hanshin Cup (G2, una prueba de grupo que reúne a los mejores velocistas y milleros) se disputó en el Hanshin Racecourse el 26 de diciembre.\n\nDiamond Knot (potro de 3 años), el favorito dirigido por Yuga Kawada, avanzó desde la zona media del pelotón con un potente remate final en los metros decisivos para arrebatar la victoria, superando por un cabeza a Ecoro Walz (caballo de 5 años), quinto favorito que había tomado brevemente el liderato por el lado interior. El tiempo ganador fue de 1:21.3.\n\nFerizzo (potro de 3 años), segundo favorito, concluyó a un cuerpo de distancia en tercera posición.",
+  "caballos": [
+   "Diamond Knot",
+   "Ecoro Walz",
+   "Ferizzo"
+  ],
+  "categoria": "jra"
  }
 }

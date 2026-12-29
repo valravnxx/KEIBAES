@@ -1,6 +1,23 @@
 {
  "noticias": [
   {
+   "id": "n4544",
+   "titular_en": "Sehzade storms to victory in G1 Asahi Hai Futurity Stakes to claim two-year-old mile crown 20 Dec 2026 21:08",
+   "fecha_texto": "2026-12-20 21:08",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4544",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Sehzade arrasa en los G1 Asahi Hai Futurity Stakes y se corona como el mejor dosañero millero",
+   "resumen": "Sehzade se impuso con claridad en los G1 Asahi Hai Futurity Stakes disputados en Hanshin Racecourse. El potro logró así el primer triunfo en un G1 de la JRA -la máxima categoría de la Asociación de Carreras de Japón- para los descendientes de su semental.",
+   "texto": "",
+   "caballos": [
+    "Sehzade",
+    "Deep Remember",
+    "Curren Hau",
+    "Brad Barows"
+   ]
+  },
+  {
    "id": "n4542",
    "titular_en": "Joyful News dominates G3 Turquoise Stakes by five lengths to claim first graded stakes victory 22 hrs",
    "fecha_texto": "2026-12-19 12:47",
@@ -10,6 +27,22 @@
    "titular": "Joyful News domina el G3 Turquoise Stakes por cinco cuerpos y logra su primera victoria en carreras de grupo",
    "resumen": "Joyful News se impuso con claridad en el G3 Turquoise Stakes disputado en el hipódromo de Nakayama bajo la monta de Christophe Lemaire. La potranca de cuatro años logró así el primer triunfo de grupo de su campaña.",
    "texto": "El Turquoise Stakes -una prueba de grupo dentro del circuito selectivo japonés- se disputó en Nakayama Racecourse el 19 de diciembre. Joyful News (potranca de 4 años), la favorita montada por Christophe Lemaire, se situó justo detrás de los líderes antes de pasar al resto del lote en la recta final para conseguir una victoria contundente por cinco cuerpos sobre la undécima favorita Watashi Matsuwa (potranca de 4 años). El tiempo ganador fue de 1:32.3.\n\nErika Express (potranca de 4 años), la segunda favorita, terminó a un cuerpo y un cuarto más atrás en la tercera posición.\n\nEn su salida anterior, había cortado una racha de puestos consecutivos entre los dos primeros que se remontaba a su debut. Sin embargo, se recuperó de manera convincente frente a un lote compuesto exclusivamente por yeguas para alzarse con su primera victoria en una carrera de grupo.",
+   "caballos": [
+    "Joyful News",
+    "Watashi Matsuwa",
+    "Erika Express"
+   ]
+  },
+  {
+   "id": "n4543",
+   "titular_en": "\"I'm amazed,\" jockey Lemaire praises Joyful News after stunning five-length victory in G3 Turquoise Stakes 22 hrs",
+   "fecha_texto": "2026-12-19 12:47",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4543",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "\"Estoy impresionado\", el jockey Lemaire elogia a Joyful News tras su rotunda victoria por cinco cuerpos en el G3 Turquoise Stakes",
+   "resumen": "Joyful News se impuso con claridad por cinco cuerpos en el G3 Turquoise Stakes bajo la monta de Christophe Lemaire. La potranca de cuatro años logró así su primera victoria en una carrera de grados -competiciones de máxima categoría del circuito-.",
+   "texto": "Joyful News (filra de 4 años), que acaparó el favoritismo con una cuota de 1,9, exhibió un cambio de ritmo arrollador para conseguir su primera victoria en una carrera de grados -competiciones de máxima categoría del circuito- en el G3 Turquoise Stakes.\n\nCorrió con comodidad hacia el exterior del pelotón intermedio antes de que el jockey Christophe Lemaire le diera una suave indicación en la recta. Joyful News respondió al instante, lanzándose por el exterior con una aceleración tremenda y superando a sus rivales en cuestión de zancadas. Ganó con rotundidad por cinco cuerpos sin necesidad de que Lemaire usara la fusta. La sorpresa Watashi Matsuwa, undécima favorita, terminó en segunda posición, mientras que la segunda favorita, Erika Express, fue tercera. El tiempo ganador fue de 1:32.3 y la apuesta trifecta pagó 51.990 yenes.\n\nLemaire se mostró visiblemente sorprendido por la amplitud de la victoria y declaró: \"Estoy impresionado. El ritmo fue el adecuado y se sintió muy bien en la recta. Su respuesta fue excelente y produjo un cambio de ritmo increíble. Teniendo en cuenta el peso que cargaba, la forma en que ganó fue realmente impresionante. Creo que sin duda puede competir a un nivel superior\". El preparador expresó una sólida confianza en su potencial para futuros éxitos.",
    "caballos": [
     "Joyful News",
     "Watashi Matsuwa",
