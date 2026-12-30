@@ -1,6 +1,37 @@
 {
  "noticias": [
   {
+   "id": "n4546",
+   "titular_en": "Masquerade Ball maintains excellent condition ahead of G1 Arima Kinen debut 6 hrs",
+   "fecha_texto": "2026-12-21 06:55",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4546",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "Masquerade Ball mantiene un estado excelente antes de su debut en el G1 Arima Kinen",
+   "resumen": "Masquerade Ball se encuentra en perfecto estado de forma tras completar su entrenamiento semanal de cara al G1 Arima Kinen -la prueba de 2.500 metros que cierra el año hípico en Japón-. Su cuidador, Hanamoto, ha confirmado que el potro no muestra signos de fatiga en su tercer compromiso otoñal.",
+   "texto": "",
+   "caballos": [
+    "Masquerade Ball"
+   ]
+  },
+  {
+   "id": "n4545",
+   "titular_en": "\"Once he gets going, he really takes off,\" jockey Iwata praises Sehzade after G1 Asahi Hai Futurity Stakes triumph 20 Dec 2026 21:14",
+   "fecha_texto": "2026-12-20 21:14",
+   "url": "https://en.netkeiba.com/news/news_detail.html?id=4545",
+   "medio": "netkeiba",
+   "categoria": "jra",
+   "titular": "«Una vez que arranca, despega de verdad», alaba el jockey Iwata a Sehzade tras su triunfo en el G1 Asahi Hai Futurity Stakes",
+   "resumen": "Sehzade se impuso con claridad en el G1 Asahi Hai Futurity Stakes para sumar su primera victoria de máxima categoría. El jockey Mirai Iwata destacó la versatilidad y el margen de mejora del potro tras la prueba.",
+   "texto": "«Una vez que arranca, despega de verdad», alaba el jockey Iwata a Sehzade tras su triunfo en el G1 Asahi Hai Futurity Stakes\n\nEl segundo favorito Sehzade se impuso con claridad en los metros finales para lograr una victoria contundente en el G1 Asahi Hai Futurity Stakes —prueba para potros de dos años considerada un test clave de precocidad— y conseguir su primer título de G1. El decimotercer favorito Deep Remember terminó en segunda posición, mientras que el séptimo favorito Curren Hau ocupó el tercer puesto. Brad Barows, el favorito de la carrera, solo pudo ser decimotercero.\n\nEl jockey Mirai Iwata declaró en una entrevista: «La pista favorecía a los caballos que progresaban desde el exterior y me brindó exactamente la carrera que esperaba. Se estiró de verdad una vez que arrancó en la fase final y me pareció muy fuerte. Tiene una salida rápida, es fácil de montar y posee la versatilidad para adaptarse a distintas situaciones de carrera. Esas son sus mayores virtudes. Todavía tiene un lado muy inmaduro, así que creo que puede ganar otra o dos carreras a medida que madure. Tanto Sehzade como yo aún tenemos mucho margen de mejora y espero que todo el mundo siga apoyándonos mientras aspiramos a dar un nuevo paso adelante».",
+   "caballos": [
+    "Sehzade",
+    "Deep Remember",
+    "Curren Hau",
+    "Brad Barows"
+   ]
+  },
+  {
    "id": "n4544",
    "titular_en": "Sehzade storms to victory in G1 Asahi Hai Futurity Stakes to claim two-year-old mile crown 20 Dec 2026 21:08",
    "fecha_texto": "2026-12-20 21:08",
